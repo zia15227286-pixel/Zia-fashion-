@@ -33,9 +33,7 @@
       </a>
 
       <div class="flex items-center gap-1.5 sm:gap-4 shrink-0">
-        <button onclick="goToCatalog()" class="text-xs sm:text-sm font-semibold text-gray-700 hover:text-[#1E3A8A] whitespace-nowrap px-1.5">
-          সব পণ্য
-        </button>
+        <button onclick="goToCatalog()" class="text-xs sm:text-sm font-semibold text-gray-700 hover:text-[#1E3A8A] whitespace-nowrap px-1.5">সব পণ্য</button>
         <button onclick="toggleSearchBar()" aria-label="খুঁজুন" class="p-1.5 sm:p-2 rounded-full text-gray-700 hover:bg-blue-50 hover:text-[#1E3A8A]">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
@@ -74,9 +72,7 @@
             <h1 class="text-2xl sm:text-4xl font-bold leading-snug mb-2">সোনামণিদের জন্য আরামদায়ক ও স্টাইলিশ পোশাক</h1>
             <p class="text-blue-100 text-sm sm:text-base">০ থেকে ১২ বছর বয়সী শিশুদের নরম কটন ফ্রক, টি-শার্ট, রম্পার ও কিডস সেট।</p>
           </div>
-          <button onclick="goToCatalog()" class="bg-white text-[#1E3A8A] hover:bg-blue-50 font-semibold px-6 py-2.5 rounded-xl shadow text-sm sm:text-base shrink-0">
-            কালেকশন দেখুন
-          </button>
+          <button onclick="goToCatalog()" class="bg-white text-[#1E3A8A] hover:bg-blue-50 font-semibold px-6 py-2.5 rounded-xl shadow text-sm sm:text-base shrink-0">কালেকশন দেখুন</button>
         </div>
       </div>
 
@@ -84,9 +80,9 @@
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
           <div>
             <h2 class="text-xl sm:text-2xl font-bold text-[#1E3A8A]">শিশুদের পোশাক</h2>
-            <p class="text-sm text-gray-500">ছবিতে ট্যাপ করে বিস্তারিত দেখুন অথবা বয়স অনুযায়ী বাছাই করুন</p>
+            <p class="text-sm text-gray-500">ছবিতে ট্যাপ করে বড় ছবি ও বিস্তারিত দেখুন</p>
           </div>
-          <div class="flex flex-wrap gap-2" id="age-filters">
+          <div class="flex flex-wrap gap-2">
             <button onclick="setAgeFilter('all')" data-age="all" class="age-filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-[#1E3A8A] text-white">সব বয়স</button>
             <button onclick="setAgeFilter('0-2')" data-age="0-2" class="age-filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white border border-gray-300 text-gray-700">০–২ বছর (0–2 yrs)</button>
             <button onclick="setAgeFilter('2-5')" data-age="2-5" class="age-filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white border border-gray-300 text-gray-700">২–৫ বছর (2–5 yrs)</button>
@@ -115,43 +111,24 @@
         <div id="auth-login-box">
           <h2 class="text-2xl font-bold text-center text-[#1E3A8A] mb-5">লগইন করুন</h2>
           <form onsubmit="handleLogin(event)" class="space-y-4">
-            <div>
-              <label class="block text-sm font-medium mb-1">ইমেইল</label>
-              <input type="email" id="login-email" required placeholder="example@mail.com" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
-            </div>
-            <div>
-              <label class="block text-sm font-medium mb-1">পাসওয়ার্ড</label>
-              <input type="password" id="login-password" required placeholder="••••••••" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
-            </div>
+            <div><label class="block text-sm font-medium mb-1">ইমেইল</label><input type="email" id="login-email" required placeholder="example@mail.com" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300" /></div>
+            <div><label class="block text-sm font-medium mb-1">পাসওয়ার্ড</label><input type="password" id="login-password" required placeholder="••••••••" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300" /></div>
             <p id="login-error" class="hidden text-xs text-red-600 font-medium"></p>
             <button type="submit" class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-3 rounded-lg">লগইন করুন</button>
           </form>
-          <p class="text-center text-sm text-gray-600 mt-5">
-            নতুন? <button onclick="toggleAuthMode('signup')" class="text-[#1E3A8A] font-semibold hover:underline">অ্যাকাউন্ট তৈরি করুন</button>
-          </p>
+          <p class="text-center text-sm text-gray-600 mt-5">নতুন? <button onclick="toggleAuthMode('signup')" class="text-[#1E3A8A] font-semibold hover:underline">অ্যাকাউন্ট তৈরি করুন</button></p>
         </div>
 
         <div id="auth-signup-box" class="hidden">
           <h2 class="text-2xl font-bold text-center text-[#1E3A8A] mb-5">নতুন অ্যাকাউন্ট</h2>
           <form onsubmit="handleSignup(event)" class="space-y-4">
-            <div>
-              <label class="block text-sm font-medium mb-1">আপনার নাম</label>
-              <input type="text" id="signup-name" required placeholder="পূর্ণ নাম" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
-            </div>
-            <div>
-              <label class="block text-sm font-medium mb-1">ইমেইল</label>
-              <input type="email" id="signup-email" required placeholder="example@mail.com" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
-            </div>
-            <div>
-              <label class="block text-sm font-medium mb-1">পাসওয়ার্ড</label>
-              <input type="password" id="signup-password" required minlength="6" placeholder="কমপক্ষে ৬ অক্ষর" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
-            </div>
+            <div><label class="block text-sm font-medium mb-1">আপনার নাম</label><input type="text" id="signup-name" required placeholder="পূর্ণ নাম" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300" /></div>
+            <div><label class="block text-sm font-medium mb-1">ইমেইল</label><input type="email" id="signup-email" required placeholder="example@mail.com" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300" /></div>
+            <div><label class="block text-sm font-medium mb-1">পাসওয়ার্ড</label><input type="password" id="signup-password" required minlength="6" placeholder="কমপক্ষে ৬ অক্ষর" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300" /></div>
             <p id="signup-error" class="hidden text-xs text-red-600 font-medium"></p>
             <button type="submit" class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-3 rounded-lg">অ্যাকাউন্ট তৈরি করুন</button>
           </form>
-          <p class="text-center text-sm text-gray-600 mt-5">
-            অ্যাকাউন্ট আছে? <button onclick="toggleAuthMode('login')" class="text-[#1E3A8A] font-semibold hover:underline">লগইন করুন</button>
-          </p>
+          <p class="text-center text-sm text-gray-600 mt-5">অ্যাকাউন্ট আছে? <button onclick="toggleAuthMode('login')" class="text-[#1E3A8A] font-semibold hover:underline">লগইন করুন</button></p>
         </div>
       </div>
     </section>
@@ -166,8 +143,7 @@
         <form onsubmit="handleAdminLogin(event)" class="space-y-4">
           <div>
             <label class="block text-sm font-medium mb-1">অ্যাডমিন পাসওয়ার্ড</label>
-            <input type="text" id="admin-password-input" required placeholder="zia2026" autocapitalize="none"
-              class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
+            <input type="text" id="admin-password-input" required placeholder="zia2026" autocapitalize="none" class="w-full px-4 py-2.5 rounded-lg border border-gray-300" />
             <p class="text-xs text-gray-400 mt-1">পাসওয়ার্ড: <code class="bg-gray-100 px-1.5 py-0.5 rounded text-gray-700">zia2026</code></p>
             <p id="admin-login-error" class="hidden text-xs text-red-600 font-semibold mt-1.5"></p>
           </div>
@@ -178,8 +154,8 @@
       <div id="admin-dashboard" class="hidden space-y-6">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-5 rounded-2xl border border-gray-200">
           <div>
-            <h2 class="text-xl sm:text-2xl font-bold text-[#1E3A8A]">অ্যাডমিন ড্যাশবোর্ড</h2>
-            <p class="text-xs sm:text-sm text-gray-500">পণ্য ও কাস্টমার অর্ডার ম্যানেজ করুন</p>
+            <h2 class="text-xl sm:text-2xl font-bold text-[#1E3A8A]">অ্যাডমিন ড্যাশবোর্ড (লাইভ ক্লাউড)</h2>
+            <p class="text-xs sm:text-sm text-emerald-600 font-medium">এখানে পণ্য যোগ করলে সব কাস্টমারের ফোনে দেখাবে</p>
           </div>
           <div class="flex gap-2.5">
             <button onclick="openProductModal()" class="bg-[#1E3A8A] hover:bg-[#2563EB] text-white px-4 py-2 rounded-lg text-sm font-semibold">+ নতুন পণ্য</button>
@@ -188,23 +164,15 @@
         </div>
 
         <div class="flex gap-3 border-b border-gray-200">
-          <button onclick="switchAdminTab('products')" id="tab-btn-products" class="px-4 py-2 font-semibold text-sm border-b-2 border-[#1E3A8A] text-[#1E3A8A]">
-            পণ্য (<span id="admin-product-count">0</span>)
-          </button>
-          <button onclick="switchAdminTab('orders')" id="tab-btn-orders" class="px-4 py-2 font-semibold text-sm border-b-2 border-transparent text-gray-500">
-            অর্ডার (<span id="admin-order-count">0</span>)
-          </button>
+          <button onclick="switchAdminTab('products')" id="tab-btn-products" class="px-4 py-2 font-semibold text-sm border-b-2 border-[#1E3A8A] text-[#1E3A8A]">পণ্য (<span id="admin-product-count">0</span>)</button>
+          <button onclick="switchAdminTab('orders')" id="tab-btn-orders" class="px-4 py-2 font-semibold text-sm border-b-2 border-transparent text-gray-500">অর্ডার (<span id="admin-order-count">0</span>)</button>
         </div>
 
         <div id="admin-tab-products" class="bg-white rounded-2xl border border-gray-200 overflow-x-auto">
           <table class="w-full text-left border-collapse">
             <thead>
               <tr class="bg-gray-50 text-gray-600 text-xs border-b border-gray-200">
-                <th class="py-3 px-3">ছবি</th>
-                <th class="py-3 px-3">নাম</th>
-                <th class="py-3 px-3">বয়স</th>
-                <th class="py-3 px-3">মূল্য</th>
-                <th class="py-3 px-3 text-right">অ্যাকশন</th>
+                <th class="py-3 px-3">ছবি</th><th class="py-3 px-3">নাম</th><th class="py-3 px-3">বয়স</th><th class="py-3 px-3">মূল্য</th><th class="py-3 px-3 text-right">অ্যাকশন</th>
               </tr>
             </thead>
             <tbody id="admin-products-tbody" class="divide-y divide-gray-100 text-sm"></tbody>
@@ -247,14 +215,13 @@
       <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
       <div id="cart-checkout-section" class="border-t border-gray-200 p-5 bg-[#FAF9F6] space-y-3">
         <div class="flex items-center justify-between font-bold">
-          <span>মোট মূল্য:</span>
-          <span class="text-[#1E3A8A] text-xl">৳ <span id="cart-total-price">0</span></span>
+          <span>মোট মূল্য:</span><span class="text-[#1E3A8A] text-xl">৳ <span id="cart-total-price">0</span></span>
         </div>
         <form id="checkout-form" onsubmit="placeCodOrder(event)" class="space-y-2.5">
           <input type="text" id="checkout-name" required placeholder="আপনার পূর্ণ নাম *" class="w-full px-3 py-2 text-sm rounded-lg border border-gray-300 bg-white" />
           <input type="tel" id="checkout-phone" required placeholder="মোবাইল নম্বর (017xxxxxxxx) *" class="w-full px-3 py-2 text-sm rounded-lg border border-gray-300 bg-white" />
           <textarea id="checkout-address" required rows="2" placeholder="ডেলিভারির ঠিকানা *" class="w-full px-3 py-2 text-sm rounded-lg border border-gray-300 bg-white"></textarea>
-          <button type="submit" class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-2.5 rounded-lg text-sm">ক্যাশ অন ডেলিভারি (COD) অর্ডার করুন</button>
+          <button type="submit" id="cod-submit-btn" class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-2.5 rounded-lg text-sm">ক্যাশ অন ডেলিভারি (COD) অর্ডার করুন</button>
           <button type="button" onclick="orderViaWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 rounded-lg text-sm">হোয়াটসঅ্যাপে অর্ডার করুন</button>
         </form>
       </div>
@@ -269,41 +236,22 @@
       </div>
       <form onsubmit="saveProductFromAdmin(event)" class="space-y-3.5">
         <input type="hidden" id="edit-product-id" />
-        <div>
-          <label class="block text-sm font-medium mb-1">পণ্যের নাম *</label>
-          <input type="text" id="prod-title" required class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm" />
-        </div>
+        <div><label class="block text-sm font-medium mb-1">পণ্যের নাম *</label><input type="text" id="prod-title" required class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm" /></div>
         <div class="grid grid-cols-2 gap-3">
-          <div>
-            <label class="block text-sm font-medium mb-1">বয়স গ্রুপ *</label>
-            <select id="prod-age" class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm">
-              <option value="0-2">০–২ বছর</option>
-              <option value="2-5">২–৫ বছর</option>
-              <option value="6-12">৬–১২ বছর</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-sm font-medium mb-1">মূল্য (৳) *</label>
-            <input type="number" id="prod-price" required min="1" class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm" />
-          </div>
+          <div><label class="block text-sm font-medium mb-1">বয়স গ্রুপ *</label><select id="prod-age" class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm"><option value="0-2">০–২ বছর</option><option value="2-5">২–৫ বছর</option><option value="6-12">৬–১২ বছর</option></select></div>
+          <div><label class="block text-sm font-medium mb-1">মূল্য (৳) *</label><input type="number" id="prod-price" required min="1" class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm" /></div>
         </div>
+        <div><label class="block text-sm font-medium mb-1">সাইজসমূহ (কমা দিয়ে) *</label><input type="text" id="prod-sizes" required class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm" /></div>
         <div>
-          <label class="block text-sm font-medium mb-1">সাইজসমূহ (কমা দিয়ে) *</label>
-          <input type="text" id="prod-sizes" required class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm" />
-        </div>
-        <div>
-          <label class="block text-sm font-medium mb-1">ছবি আপলোড</label>
+          <label class="block text-sm font-medium mb-1">ছবি আপলোড (অটোমেটিক ছোট হবে)</label>
           <input type="file" id="prod-image-file" accept="image/*" onchange="handleImageUpload(event)" class="w-full text-xs text-gray-600" />
           <input type="hidden" id="prod-image-data" />
           <div id="prod-image-preview" class="mt-2 hidden"><img src="" class="h-20 w-20 object-cover rounded-lg border" /></div>
         </div>
-        <div>
-          <label class="block text-sm font-medium mb-1">বিবরণ</label>
-          <textarea id="prod-desc" rows="2" class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm"></textarea>
-        </div>
+        <div><label class="block text-sm font-medium mb-1">বিবরণ</label><textarea id="prod-desc" rows="2" class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm"></textarea></div>
         <div class="flex justify-end gap-2 pt-2">
           <button type="button" onclick="closeProductModal()" class="px-4 py-2 rounded-lg border text-sm">বাতিল</button>
-          <button type="submit" class="px-5 py-2 rounded-lg bg-[#1E3A8A] text-white text-sm font-semibold">সংরক্ষণ করুন</button>
+          <button type="submit" id="save-prod-btn" class="px-5 py-2 rounded-lg bg-[#1E3A8A] text-white text-sm font-semibold">সংরক্ষণ করুন</button>
         </div>
       </form>
     </div>
@@ -313,9 +261,7 @@
     <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl space-y-3">
       <h3 class="text-lg font-bold text-[#1E3A8A]">কুকি নোটিস</h3>
       <p class="text-sm text-gray-600">জিয়া ফ্যাশন আপনার শপিং ব্যাগের পণ্য সংরক্ষণ ও দ্রুত চেকআউট সুবিধার জন্য ব্রাউজারের লোকাল স্টোরেজ ব্যবহার করে।</p>
-      <div class="text-right">
-        <button onclick="toggleCookieModal(false)" class="bg-[#1E3A8A] text-white px-5 py-2 rounded-lg text-sm font-semibold">বুঝেছি</button>
-      </div>
+      <div class="text-right"><button onclick="toggleCookieModal(false)" class="bg-[#1E3A8A] text-white px-5 py-2 rounded-lg text-sm font-semibold">বুঝেছি</button></div>
     </div>
   </div>
 
@@ -326,9 +272,7 @@
       <div class="space-y-1.5">
         <h3 class="text-xl font-bold">জিয়া ফ্যাশন</h3>
         <p class="text-blue-100 text-sm">আপনার স্টাইল, আপনার পরিচয়।</p>
-        <p class="pt-1 text-sm">
-          <a href="https://wa.me/8801715227286" target="_blank" class="underline underline-offset-4">হোয়াটসঅ্যাপে যোগাযোগ: +880 1715-227286</a>
-        </p>
+        <p class="pt-1 text-sm"><a href="https://wa.me/8801715227286" target="_blank" class="underline underline-offset-4">হোয়াটসঅ্যাপে যোগাযোগ: +880 1715-227286</a></p>
       </div>
       <div class="flex flex-col md:items-end justify-between gap-3">
         <div class="flex flex-wrap gap-5 text-sm font-medium">
@@ -342,6 +286,8 @@
   </footer>
 
   <script>
+    const DB_URL = 'https://zia-fashion-e4cb7-default-rtdb.firebaseio.com';
+
     function makeClothingSvg(bg, fg, label, type) {
       let s = `<rect x="70" y="42" width="60" height="52" rx="6" fill="${fg}"/><rect x="74" y="98" width="23" height="46" rx="4" fill="#1E3A8A"/><rect x="103" y="98" width="23" height="46" rx="4" fill="#1E3A8A"/>`;
       if (type === 'frock') s = `<path d="M85 45 L115 45 L125 75 L145 145 L55 145 L75 75 Z" fill="${fg}"/>`;
@@ -351,12 +297,12 @@
     }
 
     const DEFAULT_PRODUCTS = [
-      { id: 'p1', title: 'বেবি সফট কটন রম্পার', ageGroup: '0-2', price: 550, sizes: ['0-6M', '6-12M', '1-2Y'], desc: 'নবজাতক ও ছোট শিশুদের জন্য ১০০% নরম অর্গানিক কটন রম্পার।', image: makeClothingSvg('#EFF6FF', '#2563EB', 'Kids Romper', 'romper') },
-      { id: 'p2', title: 'প্রিন্সেস ফ্লোরাল কটন ফ্রক', ageGroup: '2-5', price: 890, sizes: ['2-3Y', '3-4Y', '4-5Y'], desc: 'হালকা ও আরামদায়ক সামার ফ্রক, উৎসব ও প্রতিদিনের ব্যবহারের উপযোগী।', image: makeClothingSvg('#FEF2F2', '#EC4899', 'Kids Frock', 'frock') },
-      { id: 'p3', title: 'কিডস ডাইনোসর টি-শার্ট', ageGroup: '2-5', price: 450, sizes: ['2-3Y', '3-4Y', '4-5Y'], desc: 'রঙিন প্রিন্টের ব্রিদেবল কটন টি-শার্ট।', image: makeClothingSvg('#ECFDF5', '#10B981', 'Kids T-Shirt', 'tshirt') },
-      { id: 'p4', title: 'বয়েজ সামার টু-পিস সেট', ageGroup: '6-12', price: 1150, sizes: ['6-7Y', '8-9Y', '10-12Y'], desc: 'শার্ট ও শর্টসের স্টাইলিশ ম্যাচিং কিডস সেট।', image: makeClothingSvg('#F5F3FF', '#6366F1', 'Kids Set', 'set') },
-      { id: 'p5', title: 'বেবি গার্ল স্মোকিং ফ্রক', ageGroup: '0-2', price: 750, sizes: ['3-6M', '6-12M', '1-2Y'], desc: 'আরামদায়ক স্মোকিং ডিজাইনের বেবি ফ্রক।', image: makeClothingSvg('#FFFBEB', '#F59E0B', 'Baby Frock', 'frock') },
-      { id: 'p6', title: 'জুনিয়র পোলো টি-শার্ট', ageGroup: '6-12', price: 680, sizes: ['6-8Y', '8-10Y', '10-12Y'], desc: 'প্রিমিয়াম কটন পিকে পোলো টি-শার্ট।', image: makeClothingSvg('#EFF6FF', '#1E3A8A', 'Junior Polo', 'tshirt') }
+      { id: 'p1', createdAt: 6, title: 'বেবি সফট কটন রম্পার', ageGroup: '0-2', price: 550, sizes: ['0-6M', '6-12M', '1-2Y'], desc: 'নবজাতক ও ছোট শিশুদের জন্য ১০০% নরম অর্গানিক কটন রম্পার।', image: makeClothingSvg('#EFF6FF', '#2563EB', 'Kids Romper', 'romper') },
+      { id: 'p2', createdAt: 5, title: 'প্রিন্সেস ফ্লোরাল কটন ফ্রক', ageGroup: '2-5', price: 890, sizes: ['2-3Y', '3-4Y', '4-5Y'], desc: 'হালকা ও আরামদায়ক সামার ফ্রক।', image: makeClothingSvg('#FEF2F2', '#EC4899', 'Kids Frock', 'frock') },
+      { id: 'p3', createdAt: 4, title: 'কিডস ডাইনোসর টি-শার্ট', ageGroup: '2-5', price: 450, sizes: ['2-3Y', '3-4Y', '4-5Y'], desc: 'রঙিন প্রিন্টের ব্রিদেবল কটন টি-শার্ট।', image: makeClothingSvg('#ECFDF5', '#10B981', 'Kids T-Shirt', 'tshirt') },
+      { id: 'p4', createdAt: 3, title: 'বয়েজ সামার টু-পিস সেট', ageGroup: '6-12', price: 1150, sizes: ['6-7Y', '8-9Y', '10-12Y'], desc: 'শার্ট ও শর্টসের স্টাইলিশ ম্যাচিং কিডস সেট।', image: makeClothingSvg('#F5F3FF', '#6366F1', 'Kids Set', 'set') },
+      { id: 'p5', createdAt: 2, title: 'বেবি গার্ল স্মোকিং ফ্রক', ageGroup: '0-2', price: 750, sizes: ['3-6M', '6-12M', '1-2Y'], desc: 'আরামদায়ক স্মোকিং ডিজাইনের বেবি ফ্রক।', image: makeClothingSvg('#FFFBEB', '#F59E0B', 'Baby Frock', 'frock') },
+      { id: 'p6', createdAt: 1, title: 'জুনিয়র পোলো টি-শার্ট', ageGroup: '6-12', price: 680, sizes: ['6-8Y', '8-10Y', '10-12Y'], desc: 'প্রিমিয়াম কটন পিকে পোলো টি-শার্ট।', image: makeClothingSvg('#EFF6FF', '#1E3A8A', 'Junior Polo', 'tshirt') }
     ];
 
     let products = JSON.parse(localStorage.getItem('zia_products')) || DEFAULT_PRODUCTS;
@@ -365,46 +311,58 @@
     let users = JSON.parse(localStorage.getItem('zia_users')) || [];
     let currentUser = JSON.parse(localStorage.getItem('zia_current_user')) || null;
     let isAdminAuth = sessionStorage.getItem('zia_admin_auth') === 'true';
-    let currentAgeFilter = 'all';
-    let currentSearchQuery = '';
-    let activeDetailId = null;
+    let currentAgeFilter = 'all', currentSearchQuery = '', activeDetailId = null;
 
-    function saveState() {
-      localStorage.setItem('zia_products', JSON.stringify(products));
-      localStorage.setItem('zia_cart', JSON.stringify(cart));
-      localStorage.setItem('zia_orders', JSON.stringify(orders));
-      localStorage.setItem('zia_users', JSON.stringify(users));
-      localStorage.setItem('zia_current_user', JSON.stringify(currentUser));
+    function saveLocal() {
+      try {
+        localStorage.setItem('zia_products', JSON.stringify(products));
+        localStorage.setItem('zia_cart', JSON.stringify(cart));
+        localStorage.setItem('zia_orders', JSON.stringify(orders));
+        localStorage.setItem('zia_users', JSON.stringify(users));
+        localStorage.setItem('zia_current_user', JSON.stringify(currentUser));
+      } catch (e) {}
     }
 
-    function esc(s) {
-      return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    async function loadCloudProducts() {
+      try {
+        const res = await fetch(`${DB_URL}/products.json`);
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data === null) {
+          const obj = {}; DEFAULT_PRODUCTS.forEach(p => { obj[p.id] = p; });
+          await fetch(`${DB_URL}/products.json`, { method: 'PUT', body: JSON.stringify(obj) });
+          products = [...DEFAULT_PRODUCTS];
+        } else {
+          const arr = Array.isArray(data) ? data.filter(Boolean) : Object.values(data).filter(Boolean);
+          arr.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+          products = arr;
+        }
+        saveLocal(); renderProducts();
+        if (isAdminAuth) renderAdminProducts();
+      } catch (e) {}
     }
 
-    function showToast(msg) {
-      const t = document.getElementById('toast');
-      t.textContent = msg;
-      t.classList.remove('hidden');
-      clearTimeout(window._tt);
-      window._tt = setTimeout(() => t.classList.add('hidden'), 2600);
+    async function loadCloudOrders() {
+      try {
+        const res = await fetch(`${DB_URL}/orders.json`);
+        if (!res.ok) return;
+        const data = await res.json();
+        orders = data ? Object.values(data).filter(Boolean).sort((a, b) => (b.createdTs || 0) - (a.createdTs || 0)) : [];
+        saveLocal();
+        if (isAdminAuth) renderAdminOrders();
+      } catch (e) {}
     }
 
-    function toggleCookieModal(open) {
-      const m = document.getElementById('cookie-modal');
-      m.classList.toggle('hidden', !open);
-      m.classList.toggle('flex', open);
-    }
-
-    function goToCatalog() {
-      navigateTo('home');
-      setTimeout(() => document.getElementById('catalog-section')?.scrollIntoView({ behavior: 'smooth' }), 60);
-    }
+    function esc(s) { return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+    function showToast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.classList.remove('hidden'); clearTimeout(window._tt); window._tt = setTimeout(() => t.classList.add('hidden'), 2800); }
+    function toggleCookieModal(open) { const m = document.getElementById('cookie-modal'); m.classList.toggle('hidden', !open); m.classList.toggle('flex', open); }
+    function goToCatalog() { navigateTo('home'); setTimeout(() => document.getElementById('catalog-section')?.scrollIntoView({ behavior: 'smooth' }), 60); }
 
     function navigateTo(view) {
       ['home', 'login', 'admin'].forEach(v => document.getElementById('view-' + v).classList.add('hidden'));
       document.getElementById('view-' + view).classList.remove('hidden');
-      const targetHash = view === 'admin' ? '#/admin' : (view === 'login' ? '#/login' : '#/');
-      if (window.location.hash !== targetHash) window.location.hash = targetHash;
+      const th = view === 'admin' ? '#/admin' : (view === 'login' ? '#/login' : '#/');
+      if (window.location.hash !== th) window.location.hash = th;
       if (view === 'admin') renderAdminView();
       else if (view === 'login') renderAuthView();
       else renderProducts();
@@ -418,21 +376,14 @@
       else navigateTo('home');
     }
 
-    function toggleSearchBar() {
-      const b = document.getElementById('search-bar-container');
-      b.classList.toggle('hidden');
-      if (!b.classList.contains('hidden')) document.getElementById('search-input').focus();
-    }
-
+    function toggleSearchBar() { const b = document.getElementById('search-bar-container'); b.classList.toggle('hidden'); if (!b.classList.contains('hidden')) document.getElementById('search-input').focus(); }
     function handleSearch(v) { currentSearchQuery = v.trim().toLowerCase(); navigateTo('home'); }
     function clearSearch() { document.getElementById('search-input').value = ''; currentSearchQuery = ''; document.getElementById('search-bar-container').classList.add('hidden'); renderProducts(); }
 
     function setAgeFilter(age) {
       currentAgeFilter = age;
       document.querySelectorAll('.age-filter-btn').forEach(b => {
-        b.className = b.dataset.age === age
-          ? 'age-filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-[#1E3A8A] text-white'
-          : 'age-filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white border border-gray-300 text-gray-700';
+        b.className = b.dataset.age === age ? 'age-filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-[#1E3A8A] text-white' : 'age-filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white border border-gray-300 text-gray-700';
       });
       renderProducts();
     }
@@ -441,8 +392,7 @@
     function ageLabel(c) { return c === '0-2' ? '০–২ বছর' : (c === '2-5' ? '২–৫ বছর' : '৬–১২ বছর'); }
 
     function renderProducts() {
-      const grid = document.getElementById('product-grid');
-      const empty = document.getElementById('empty-products');
+      const grid = document.getElementById('product-grid'), empty = document.getElementById('empty-products');
       const list = products.filter(p => (currentAgeFilter === 'all' || p.ageGroup === currentAgeFilter) && (!currentSearchQuery || p.title.toLowerCase().includes(currentSearchQuery) || (p.desc || '').toLowerCase().includes(currentSearchQuery)));
       if (!list.length) { grid.innerHTML = ''; empty.classList.remove('hidden'); return; }
       empty.classList.add('hidden');
@@ -471,8 +421,7 @@
     }
 
     function openDetail(id) {
-      const p = products.find(x => x.id === id);
-      if (!p) return;
+      const p = products.find(x => x.id === id); if (!p) return;
       activeDetailId = id;
       document.getElementById('detail-img').src = p.image;
       document.getElementById('detail-age').textContent = ageLabel(p.ageGroup);
@@ -480,215 +429,160 @@
       document.getElementById('detail-desc').textContent = p.desc || '';
       document.getElementById('detail-price').textContent = p.price;
       document.getElementById('detail-size').innerHTML = (p.sizes || ['Standard']).map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
-      const m = document.getElementById('detail-modal');
-      m.classList.remove('hidden'); m.classList.add('flex');
+      const m = document.getElementById('detail-modal'); m.classList.remove('hidden'); m.classList.add('flex');
     }
-
-    function closeDetailModal() {
-      const m = document.getElementById('detail-modal');
-      m.classList.add('hidden'); m.classList.remove('flex');
-    }
-
-    function addDetailToCart() {
-      if (!activeDetailId) return;
-      const sz = document.getElementById('detail-size').value;
-      addToCart(activeDetailId, sz);
-      closeDetailModal();
-    }
+    function closeDetailModal() { const m = document.getElementById('detail-modal'); m.classList.add('hidden'); m.classList.remove('flex'); }
+    function addDetailToCart() { if (activeDetailId) { addToCart(activeDetailId, document.getElementById('detail-size').value); closeDetailModal(); } }
 
     function addToCart(id, forceSize = null) {
-      const p = products.find(x => x.id === id);
-      if (!p) return;
+      const p = products.find(x => x.id === id); if (!p) return;
       const sz = forceSize || document.getElementById('size-select-' + id)?.value || (p.sizes?.[0] || 'Standard');
       const ex = cart.find(i => i.productId === id && i.size === sz);
-      if (ex) ex.qty += 1;
-      else cart.push({ productId: p.id, title: p.title, price: Number(p.price), image: p.image, size: sz, qty: 1 });
-      saveState(); updateCartUI(); showToast(`"${p.title}" ব্যাগে যোগ হয়েছে`);
+      if (ex) ex.qty += 1; else cart.push({ productId: p.id, title: p.title, price: Number(p.price), image: p.image, size: sz, qty: 1 });
+      saveLocal(); updateCartUI(); showToast(`"${p.title}" ব্যাগে যোগ হয়েছে`);
     }
 
-    function updateCartQty(idx, d) {
-      cart[idx].qty += d;
-      if (cart[idx].qty <= 0) cart.splice(idx, 1);
-      saveState(); updateCartUI();
-    }
-
-    function removeFromCart(idx) { cart.splice(idx, 1); saveState(); updateCartUI(); }
+    function updateCartQty(idx, d) { cart[idx].qty += d; if (cart[idx].qty <= 0) cart.splice(idx, 1); saveLocal(); updateCartUI(); }
+    function removeFromCart(idx) { cart.splice(idx, 1); saveLocal(); updateCartUI(); }
 
     function updateCartUI() {
       document.getElementById('cart-count').textContent = cart.reduce((s, i) => s + i.qty, 0);
       document.getElementById('cart-total-price').textContent = cart.reduce((s, i) => s + i.price * i.qty, 0);
-      const box = document.getElementById('cart-items-container');
-      const chk = document.getElementById('cart-checkout-section');
-      if (!cart.length) {
-        box.innerHTML = `<div class="text-center py-14 text-gray-500">আপনার শপিং ব্যাগ খালি</div>`;
-        chk.classList.add('hidden'); return;
-      }
+      const box = document.getElementById('cart-items-container'), chk = document.getElementById('cart-checkout-section');
+      if (!cart.length) { box.innerHTML = `<div class="text-center py-14 text-gray-500">আপনার শপিং ব্যাগ খালি</div>`; chk.classList.add('hidden'); return; }
       chk.classList.remove('hidden');
-      box.innerHTML = cart.map((i, idx) => `
-        <div class="flex gap-3 border rounded-xl p-3">
-          <img src="${esc(i.image)}" class="w-16 h-16 rounded-lg object-cover bg-gray-50 shrink-0" />
-          <div class="flex-1 min-w-0">
-            <h4 class="font-semibold text-sm truncate">${esc(i.title)}</h4>
-            <p class="text-xs text-gray-500">সাইজ: ${esc(i.size)} • ৳ ${i.price}</p>
-            <div class="flex items-center justify-between mt-2">
-              <div class="flex items-center border rounded-lg">
-                <button onclick="updateCartQty(${idx},-1)" class="px-2 py-0.5 text-sm font-bold">-</button>
-                <span class="px-2 text-xs font-semibold">${i.qty}</span>
-                <button onclick="updateCartQty(${idx},1)" class="px-2 py-0.5 text-sm font-bold">+</button>
-              </div>
-              <button onclick="removeFromCart(${idx})" class="text-xs text-red-500">বাদ দিন</button>
+      box.innerHTML = cart.map((i, idx) => `<div class="flex gap-3 border rounded-xl p-3">
+        <img src="${esc(i.image)}" class="w-16 h-16 rounded-lg object-cover bg-gray-50 shrink-0" />
+        <div class="flex-1 min-w-0">
+          <h4 class="font-semibold text-sm truncate">${esc(i.title)}</h4>
+          <p class="text-xs text-gray-500">সাইজ: ${esc(i.size)} • ৳ ${i.price}</p>
+          <div class="flex items-center justify-between mt-2">
+            <div class="flex items-center border rounded-lg">
+              <button onclick="updateCartQty(${idx},-1)" class="px-2 py-0.5 text-sm font-bold">-</button>
+              <span class="px-2 text-xs font-semibold">${i.qty}</span>
+              <button onclick="updateCartQty(${idx},1)" class="px-2 py-0.5 text-sm font-bold">+</button>
             </div>
+            <button onclick="removeFromCart(${idx})" class="text-xs text-red-500">বাদ দিন</button>
           </div>
-        </div>`).join('');
+        </div>
+      </div>`).join('');
     }
 
     function toggleCartDrawer(open) {
-      const ov = document.getElementById('cart-overlay');
-      const dr = document.getElementById('cart-drawer');
+      const ov = document.getElementById('cart-overlay'), dr = document.getElementById('cart-drawer');
       if (open) { updateCartUI(); ov.classList.remove('hidden'); setTimeout(() => dr.classList.remove('translate-x-full'), 10); }
       else { dr.classList.add('translate-x-full'); setTimeout(() => ov.classList.add('hidden'), 300); }
     }
 
-    function placeCodOrder(e) {
-      e.preventDefault();
-      if (!cart.length) return;
+    async function placeCodOrder(e) {
+      e.preventDefault(); if (!cart.length) return;
+      const btn = document.getElementById('cod-submit-btn'); btn.disabled = true; btn.textContent = 'অর্ডার পাঠানো হচ্ছে...';
       const ord = {
-        id: 'ORD-' + Date.now().toString().slice(-6),
+        id: 'ORD-' + Date.now().toString().slice(-6), createdTs: Date.now(),
         customerName: document.getElementById('checkout-name').value.trim(),
         phone: document.getElementById('checkout-phone').value.trim(),
         address: document.getElementById('checkout-address').value.trim(),
-        items: [...cart],
+        items: cart.map(i => ({ title: i.title, size: i.size, qty: i.qty, price: i.price })),
         total: cart.reduce((s, i) => s + i.price * i.qty, 0),
-        status: 'নতুন অর্ডার',
-        createdAt: new Date().toLocaleString('bn-BD')
+        status: 'নতুন অর্ডার', createdAt: new Date().toLocaleString('bn-BD')
       };
-      orders.unshift(ord); cart = []; saveState(); updateCartUI();
+      try { await fetch(`${DB_URL}/orders/${ord.id}.json`, { method: 'PUT', body: JSON.stringify(ord) }); } catch (err) {}
+      orders.unshift(ord); cart = []; saveLocal(); updateCartUI();
       document.getElementById('checkout-form').reset(); toggleCartDrawer(false);
+      btn.disabled = false; btn.textContent = 'ক্যাশ অন ডেলিভারি (COD) অর্ডার করুন';
       showToast(`অর্ডার (${ord.id}) সফলভাবে গ্রহণ করা হয়েছে!`);
     }
 
     function orderViaWhatsApp() {
       if (!cart.length) return;
-      const n = document.getElementById('checkout-name').value.trim() || 'দেওয়া হয়নি';
-      const p = document.getElementById('checkout-phone').value.trim() || 'দেওয়া হয়নি';
-      const a = document.getElementById('checkout-address').value.trim() || 'দেওয়া হয়নি';
-      const t = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const n = document.getElementById('checkout-name').value.trim() || 'দেওয়া হয়নি', p = document.getElementById('checkout-phone').value.trim() || 'দেওয়া হয়নি', a = document.getElementById('checkout-address').value.trim() || 'দেওয়া হয়নি', t = cart.reduce((s, i) => s + i.price * i.qty, 0);
       const lines = cart.map((i, x) => `${x + 1}. ${i.title} (${i.size}) x${i.qty} = ৳${i.price * i.qty}`).join('\n');
       window.open(`https://wa.me/8801715227286?text=${encodeURIComponent(`আসসালামু আলাইকুম, আমি জিয়া ফ্যাশন থেকে অর্ডার করতে চাই:\n\n${lines}\n\nমোট: ৳${t}\nনাম: ${n}\nফোন: ${p}\nঠিকানা: ${a}`)}`, '_blank');
     }
 
-    function toggleAuthMode(m) {
-      document.getElementById('auth-login-box').classList.toggle('hidden', m === 'signup');
-      document.getElementById('auth-signup-box').classList.toggle('hidden', m === 'login');
-    }
-
+    function toggleAuthMode(m) { document.getElementById('auth-login-box').classList.toggle('hidden', m === 'signup'); document.getElementById('auth-signup-box').classList.toggle('hidden', m === 'login'); }
     function renderAuthView() {
       document.getElementById('nav-user-label').textContent = currentUser ? currentUser.name.split(' ')[0] : '';
       document.getElementById('account-logged-in').classList.toggle('hidden', !currentUser);
       document.getElementById('auth-login-box').classList.toggle('hidden', !!currentUser);
       document.getElementById('auth-signup-box').classList.add('hidden');
-      if (currentUser) {
-        document.getElementById('logged-in-name').textContent = currentUser.name;
-        document.getElementById('logged-in-email').textContent = currentUser.email;
-        document.getElementById('user-avatar-initial').textContent = currentUser.name.charAt(0);
-      }
+      if (currentUser) { document.getElementById('logged-in-name').textContent = currentUser.name; document.getElementById('logged-in-email').textContent = currentUser.email; document.getElementById('user-avatar-initial').textContent = currentUser.name.charAt(0); }
     }
-
     function handleLogin(e) {
       e.preventDefault();
-      const email = document.getElementById('login-email').value.trim().toLowerCase();
-      const pw = document.getElementById('login-password').value;
-      const u = users.find(x => x.email === email && x.password === pw);
-      const err = document.getElementById('login-error');
+      const email = document.getElementById('login-email').value.trim().toLowerCase(), pw = document.getElementById('login-password').value, u = users.find(x => x.email === email && x.password === pw), err = document.getElementById('login-error');
       if (!u) { err.textContent = 'ইমেইল বা পাসওয়ার্ড সঠিক নয়!'; err.classList.remove('hidden'); return; }
-      err.classList.add('hidden');
-      currentUser = { name: u.name, email: u.email }; saveState(); renderAuthView(); showToast('লগইন সফল হয়েছে!');
+      err.classList.add('hidden'); currentUser = { name: u.name, email: u.email }; saveLocal(); renderAuthView(); showToast('লগইন সফল হয়েছে!');
     }
-
     function handleSignup(e) {
       e.preventDefault();
-      const name = document.getElementById('signup-name').value.trim();
-      const email = document.getElementById('signup-email').value.trim().toLowerCase();
-      const password = document.getElementById('signup-password').value;
-      const err = document.getElementById('signup-error');
+      const name = document.getElementById('signup-name').value.trim(), email = document.getElementById('signup-email').value.trim().toLowerCase(), password = document.getElementById('signup-password').value, err = document.getElementById('signup-error');
       if (users.some(x => x.email === email)) { err.textContent = 'এই ইমেইলে আগেই অ্যাকাউন্ট আছে!'; err.classList.remove('hidden'); return; }
-      err.classList.add('hidden');
-      users.push({ name, email, password });
-      currentUser = { name, email }; saveState(); renderAuthView(); showToast('অ্যাকাউন্ট তৈরি হয়েছে!');
+      err.classList.add('hidden'); users.push({ name, email, password }); currentUser = { name, email }; saveLocal(); renderAuthView(); showToast('অ্যাকাউন্ট তৈরি হয়েছে!');
     }
-
-    function logoutUser() { currentUser = null; saveState(); renderAuthView(); showToast('লগআউট সম্পন্ন'); }
+    function logoutUser() { currentUser = null; saveLocal(); renderAuthView(); showToast('লগআউট সম্পন্ন'); }
 
     function handleAdminLogin(e) {
       e.preventDefault();
-      const pw = document.getElementById('admin-password-input').value.trim().toLowerCase();
-      const err = document.getElementById('admin-login-error');
-      if (pw === 'zia2026') {
-        err.classList.add('hidden');
-        isAdminAuth = true; sessionStorage.setItem('zia_admin_auth', 'true');
-        document.getElementById('admin-password-input').value = '';
-        renderAdminView(); showToast('অ্যাডমিন প্যানেলে স্বাগতম');
-      } else {
-        err.textContent = 'ভুল পাসওয়ার্ড! ছোট হাতের অক্ষরে zia2026 লিখুন।';
-        err.classList.remove('hidden');
-      }
+      const pw = document.getElementById('admin-password-input').value.trim().toLowerCase(), err = document.getElementById('admin-login-error');
+      if (pw === 'zia2026') { err.classList.add('hidden'); isAdminAuth = true; sessionStorage.setItem('zia_admin_auth', 'true'); document.getElementById('admin-password-input').value = ''; renderAdminView(); showToast('অ্যাডমিন প্যানেলে স্বাগতম'); }
+      else { err.textContent = 'ভুল পাসওয়ার্ড! zia2026 লিখুন।'; err.classList.remove('hidden'); }
     }
-
     function adminLogout() { isAdminAuth = false; sessionStorage.removeItem('zia_admin_auth'); renderAdminView(); }
-
     function renderAdminView() {
       document.getElementById('admin-gate').classList.toggle('hidden', isAdminAuth);
       document.getElementById('admin-dashboard').classList.toggle('hidden', !isAdminAuth);
-      if (isAdminAuth) { renderAdminProducts(); renderAdminOrders(); }
+      if (isAdminAuth) { renderAdminProducts(); renderAdminOrders(); loadCloudProducts(); loadCloudOrders(); }
     }
-
     function switchAdminTab(tab) {
       document.getElementById('admin-tab-products').classList.toggle('hidden', tab !== 'products');
       document.getElementById('admin-tab-orders').classList.toggle('hidden', tab !== 'orders');
       document.getElementById('tab-btn-products').className = tab === 'products' ? 'px-4 py-2 font-semibold text-sm border-b-2 border-[#1E3A8A] text-[#1E3A8A]' : 'px-4 py-2 font-semibold text-sm border-b-2 border-transparent text-gray-500';
       document.getElementById('tab-btn-orders').className = tab === 'orders' ? 'px-4 py-2 font-semibold text-sm border-b-2 border-[#1E3A8A] text-[#1E3A8A]' : 'px-4 py-2 font-semibold text-sm border-b-2 border-transparent text-gray-500';
+      if (tab === 'orders') loadCloudOrders();
     }
 
     function renderAdminProducts() {
       document.getElementById('admin-product-count').textContent = products.length;
-      document.getElementById('admin-products-tbody').innerHTML = products.map(p => `
-        <tr>
-          <td class="py-2.5 px-3"><img src="${esc(p.image)}" class="w-11 h-11 rounded-lg object-cover border" /></td>
-          <td class="py-2.5 px-3 font-semibold">${esc(p.title)}</td>
-          <td class="py-2.5 px-3 text-gray-600 text-xs">${ageLabel(p.ageGroup)}</td>
-          <td class="py-2.5 px-3 font-semibold text-[#1E3A8A]">৳ ${p.price}</td>
-          <td class="py-2.5 px-3 text-right space-x-2 text-xs">
-            <button onclick="openProductModal('${esc(p.id)}')" class="text-[#2563EB] font-semibold">এডিট</button>
-            <button onclick="deleteProduct('${esc(p.id)}')" class="text-red-600 font-semibold">ডিলিট</button>
-          </td>
-        </tr>`).join('');
+      document.getElementById('admin-products-tbody').innerHTML = products.map(p => `<tr>
+        <td class="py-2.5 px-3"><img src="${esc(p.image)}" class="w-11 h-11 rounded-lg object-cover border" /></td>
+        <td class="py-2.5 px-3 font-semibold">${esc(p.title)}</td>
+        <td class="py-2.5 px-3 text-gray-600 text-xs">${ageLabel(p.ageGroup)}</td>
+        <td class="py-2.5 px-3 font-semibold text-[#1E3A8A]">৳ ${p.price}</td>
+        <td class="py-2.5 px-3 text-right space-x-2 text-xs">
+          <button onclick="openProductModal('${esc(p.id)}')" class="text-[#2563EB] font-semibold">এডিট</button>
+          <button onclick="deleteProduct('${esc(p.id)}')" class="text-red-600 font-semibold">ডিলিট</button>
+        </td>
+      </tr>`).join('');
     }
 
     function renderAdminOrders() {
       document.getElementById('admin-order-count').textContent = orders.length;
       const c = document.getElementById('admin-orders-list');
       if (!orders.length) { c.innerHTML = `<div class="bg-white p-6 rounded-xl border text-center text-gray-500 text-sm">এখনো কোনো অর্ডার আসেনি।</div>`; return; }
-      c.innerHTML = orders.map((o, idx) => `
-        <div class="bg-white p-4 rounded-xl border space-y-1.5">
-          <div class="flex justify-between items-center">
-            <span class="font-bold text-[#1E3A8A]">${esc(o.id)}</span>
-            <select onchange="updateOrderStatus(${idx}, this.value)" class="text-xs border rounded px-2 py-1">
-              <option ${o.status==='নতুন অর্ডার'?'selected':''}>নতুন অর্ডার</option>
-              <option ${o.status==='কনফার্মড'?'selected':''}>কনফার্মড</option>
-              <option ${o.status==='ডেলিভারড'?'selected':''}>ডেলিভারড</option>
-            </select>
-          </div>
-          <p class="text-sm font-semibold">${esc(o.customerName)} • ${esc(o.phone)}</p>
-          <p class="text-xs text-gray-600">${esc(o.address)}</p>
-          <p class="text-xs text-gray-700">${o.items.map(i => `${esc(i.title)} (${esc(i.size)}) x${i.qty}`).join(', ')} — <b>৳ ${o.total}</b></p>
-        </div>`).join('');
+      c.innerHTML = orders.map(o => `<div class="bg-white p-4 rounded-xl border space-y-1.5">
+        <div class="flex justify-between items-center">
+          <span class="font-bold text-[#1E3A8A]">${esc(o.id)}</span>
+          <select onchange="updateOrderStatus('${esc(o.id)}', this.value)" class="text-xs border rounded px-2 py-1">
+            <option ${o.status==='নতুন অর্ডার'?'selected':''}>নতুন অর্ডার</option>
+            <option ${o.status==='কনফার্মড'?'selected':''}>কনফার্মড</option>
+            <option ${o.status==='ডেলিভারড'?'selected':''}>ডেলিভারড</option>
+          </select>
+        </div>
+        <p class="text-sm font-semibold">${esc(o.customerName)} • ${esc(o.phone)}</p>
+        <p class="text-xs text-gray-600">${esc(o.address)}</p>
+        <p class="text-xs text-gray-700">${(o.items||[]).map(i => `${esc(i.title)} (${esc(i.size)}) x${i.qty}`).join(', ')} — <b>৳ ${o.total}</b></p>
+      </div>`).join('');
     }
 
-    function updateOrderStatus(idx, s) { orders[idx].status = s; saveState(); showToast('স্ট্যাটাস আপডেট হয়েছে'); }
+    async function updateOrderStatus(id, s) {
+      const o = orders.find(x => x.id === id); if (o) o.status = s;
+      try { await fetch(`${DB_URL}/orders/${id}.json`, { method: 'PATCH', body: JSON.stringify({ status: s }) }); } catch (e) {}
+      saveLocal(); showToast('স্ট্যাটাস আপডেট হয়েছে');
+    }
 
     function openProductModal(id = null) {
-      const m = document.getElementById('product-modal');
-      const prev = document.getElementById('prod-image-preview');
+      const m = document.getElementById('product-modal'), prev = document.getElementById('prod-image-preview');
       document.getElementById('edit-product-id').value = id || '';
       document.getElementById('prod-image-file').value = '';
       if (id) {
@@ -720,15 +614,26 @@
       const f = e.target.files[0]; if (!f) return;
       const r = new FileReader();
       r.onload = ev => {
-        document.getElementById('prod-image-data').value = ev.target.result;
-        const prev = document.getElementById('prod-image-preview');
-        prev.querySelector('img').src = ev.target.result; prev.classList.remove('hidden');
+        const img = new Image();
+        img.onload = () => {
+          const max = 680; let w = img.width, h = img.height;
+          if (w > h && w > max) { h = Math.round(h * max / w); w = max; }
+          else if (h > max) { w = Math.round(w * max / h); h = max; }
+          const c = document.createElement('canvas'); c.width = w; c.height = h;
+          c.getContext('2d').drawImage(img, 0, 0, w, h);
+          const url = c.toDataURL('image/jpeg', 0.72);
+          document.getElementById('prod-image-data').value = url;
+          const prev = document.getElementById('prod-image-preview');
+          prev.querySelector('img').src = url; prev.classList.remove('hidden');
+        };
+        img.src = ev.target.result;
       };
       r.readAsDataURL(f);
     }
 
-    function saveProductFromAdmin(e) {
+    async function saveProductFromAdmin(e) {
       e.preventDefault();
+      const btn = document.getElementById('save-prod-btn'); btn.disabled = true; btn.textContent = 'সেভ হচ্ছে...';
       const id = document.getElementById('edit-product-id').value;
       const title = document.getElementById('prod-title').value.trim();
       const ageGroup = document.getElementById('prod-age').value;
@@ -736,23 +641,29 @@
       const sizes = document.getElementById('prod-sizes').value.split(',').map(s => s.trim()).filter(Boolean);
       const desc = document.getElementById('prod-desc').value.trim();
       const image = document.getElementById('prod-image-data').value || makeClothingSvg('#EFF6FF', '#2563EB', title.slice(0, 12), 'set');
-      if (id) {
-        const i = products.findIndex(x => x.id === id);
-        if (i !== -1) products[i] = { id, title, ageGroup, price, sizes, desc, image };
-      } else {
-        products.unshift({ id: 'p-' + Date.now(), title, ageGroup, price, sizes, desc, image });
+      const existing = id ? products.find(x => x.id === id) : null;
+      const item = { id: id || ('p-' + Date.now()), createdAt: existing ? (existing.createdAt || Date.now()) : Date.now(), title, ageGroup, price, sizes, desc, image };
+      try {
+        const res = await fetch(`${DB_URL}/products/${item.id}.json`, { method: 'PUT', body: JSON.stringify(item) });
+        if (!res.ok) throw new Error();
+        if (existing) { const idx = products.findIndex(x => x.id === id); products[idx] = item; } else { products.unshift(item); }
+        saveLocal(); closeProductModal(); renderAdminProducts(); renderProducts(); showToast('পণ্য সবার জন্য সেভ হয়েছে!');
+      } catch (err) {
+        showToast('সেভ হয়নি! Firebase Rules-এ true দিয়ে Publish করুন।');
+      } finally {
+        btn.disabled = false; btn.textContent = 'সংরক্ষণ করুন';
       }
-      saveState(); closeProductModal(); renderAdminProducts(); renderProducts(); showToast('পণ্য সংরক্ষিত হয়েছে');
     }
 
-    function deleteProduct(id) {
+    async function deleteProduct(id) {
       if (!confirm('পণ্যটি মুছে ফেলবেন?')) return;
+      try { await fetch(`${DB_URL}/products/${id}.json`, { method: 'DELETE' }); } catch (e) {}
       products = products.filter(x => x.id !== id);
-      saveState(); renderAdminProducts(); renderProducts(); showToast('পণ্য ডিলিট হয়েছে');
+      saveLocal(); renderAdminProducts(); renderProducts(); showToast('পণ্য ডিলিট হয়েছে');
     }
 
     window.addEventListener('hashchange', checkRoute);
-    document.addEventListener('DOMContentLoaded', () => { renderAuthView(); updateCartUI(); checkRoute(); });
+    document.addEventListener('DOMContentLoaded', () => { renderAuthView(); updateCartUI(); checkRoute(); loadCloudProducts(); });
   </script>
 </body>
 </html>
