@@ -3,78 +3,51 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>জিয়া ফ্যাশন | ZIA FASHION — শিশুদের পোশাক</title>
+  <title>জিয়া ফ্যাশন | ZIA FASHION</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            cream: '#FAF9F6',
-            royal: '#1E3A8A',
-            royalBright: '#2563EB',
-          },
-          fontFamily: {
-            sans: ['"Hind Siliguri"', '"Noto Sans Bengali"', 'sans-serif'],
-          },
-        },
-      },
-    };
-  </script>
   <style>
-    body {
-      background-color: #FAF9F6;
-      font-family: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
-      color: #1F2937;
-    }
+    body { background-color: #FAF9F6; font-family: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif; color: #1F2937; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col bg-[#FAF9F6]">
 
-  <div class="bg-[#1E3A8A] text-white text-center py-2 px-4 text-xs sm:text-sm font-medium tracking-wide">
+  <div class="bg-[#1E3A8A] text-white text-center py-2 px-3 text-xs sm:text-sm font-medium">
     ঐতিহ্যের ছোঁয়া, আধুনিকতার সাজ — জিয়া ফ্যাশন
   </div>
 
-  <header class="sticky top-0 z-40 bg-[#FAF9F6]/95 backdrop-blur border-b border-gray-200/80">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-      <a href="#/" onclick="navigateTo('home'); return false;" class="flex items-center gap-2.5 group">
-        <div class="w-9 h-9 rounded-lg bg-[#1E3A8A] flex items-center justify-center text-white shadow-sm group-hover:bg-[#2563EB] transition">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+  <header class="sticky top-0 z-40 bg-[#FAF9F6]/95 backdrop-blur border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <a href="#/" onclick="navigateTo('home'); return false;" class="flex items-center gap-2 shrink-0">
+        <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-[#1E3A8A] flex items-center justify-center text-white">
+          <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.5 3.5L19 5l-1.5 5H6.5L5 5l4.5 1.5L12 3zM6.5 10h11v9a2 2 0 01-2 2h-7a2 2 0 01-2-2v-9z" />
           </svg>
         </div>
-        <div class="leading-tight">
-          <span class="block text-lg sm:text-xl font-bold text-[#1E3A8A]">জিয়া ফ্যাশন</span>
-          <span class="block text-[10px] tracking-[0.2em] font-semibold text-gray-500 uppercase">ZIA FASHION</span>
+        <div class="leading-none whitespace-nowrap">
+          <span class="block text-base sm:text-xl font-bold text-[#1E3A8A]">জিয়া ফ্যাশন</span>
+          <span class="block text-[9px] sm:text-[10px] tracking-[0.15em] font-semibold text-gray-500">ZIA FASHION</span>
         </div>
       </a>
 
-      <div class="flex items-center gap-3 sm:gap-5">
-        <button onclick="navigateTo('home'); setTimeout(() => document.getElementById('catalog-section')?.scrollIntoView({behavior:'smooth'}), 50)"
-          class="text-sm sm:text-base font-medium text-gray-700 hover:text-[#1E3A8A] transition">
+      <div class="flex items-center gap-1.5 sm:gap-4 shrink-0">
+        <button onclick="goToCatalog()" class="text-xs sm:text-sm font-semibold text-gray-700 hover:text-[#1E3A8A] whitespace-nowrap px-1.5">
           সব পণ্য
         </button>
-
-        <button onclick="toggleSearchBar()" aria-label="পণ্য খুঁজুন"
-          class="p-2 rounded-full text-gray-700 hover:bg-blue-50 hover:text-[#1E3A8A] transition">
+        <button onclick="toggleSearchBar()" aria-label="খুঁজুন" class="p-1.5 sm:p-2 rounded-full text-gray-700 hover:bg-blue-50 hover:text-[#1E3A8A]">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
           </svg>
         </button>
-
-        <button onclick="navigateTo('login')" id="nav-user-btn" aria-label="লগইন"
-          class="flex items-center gap-1.5 p-2 rounded-full text-gray-700 hover:bg-blue-50 hover:text-[#1E3A8A] transition">
+        <button onclick="navigateTo('login')" aria-label="লগইন" class="flex items-center gap-1 p-1.5 sm:p-2 rounded-full text-gray-700 hover:bg-blue-50 hover:text-[#1E3A8A]">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
           </svg>
           <span id="nav-user-label" class="hidden md:inline text-sm font-medium"></span>
         </button>
-
-        <button onclick="toggleCartDrawer(true)"
-          class="flex items-center gap-1.5 bg-[#1E3A8A] hover:bg-[#2563EB] text-white px-3.5 py-2 rounded-full text-sm font-medium shadow-sm transition">
+        <button onclick="toggleCartDrawer(true)" class="flex items-center gap-1 bg-[#1E3A8A] hover:bg-[#2563EB] text-white px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
           </svg>
@@ -84,359 +57,284 @@
     </div>
 
     <div id="search-bar-container" class="hidden border-t border-gray-200 bg-white">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center gap-3">
-        <input type="text" id="search-input" oninput="handleSearch(this.value)"
-          placeholder="শিশুদের পোশাক খুঁজুন (যেমন: ফ্রক, টি-শার্ট, রম্পার)..."
-          class="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#2563EB] text-sm" />
-        <button onclick="clearSearch()" class="text-sm text-gray-500 hover:text-gray-800 px-2 py-1">বন্ধ</button>
+      <div class="max-w-7xl mx-auto px-4 py-2.5 flex items-center gap-2">
+        <input type="text" id="search-input" oninput="handleSearch(this.value)" placeholder="শিশুদের পোশাক খুঁজুন (ফ্রক, টি-শার্ট, রম্পার)..."
+          class="w-full px-3.5 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#2563EB] text-sm" />
+        <button onclick="clearSearch()" class="text-sm text-gray-600 px-2 py-1">বন্ধ</button>
       </div>
     </div>
   </header>
 
   <main class="flex-1">
     <section id="view-home" class="block">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-4">
-        <div class="rounded-2xl bg-gradient-to-r from-[#1E3A8A] to-[#2563EB] text-white p-7 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-md">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-2">
+        <div class="rounded-2xl bg-gradient-to-r from-[#1E3A8A] to-[#2563EB] text-white p-6 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-5 shadow">
           <div class="max-w-xl">
-            <span class="inline-block bg-white/15 text-xs sm:text-sm px-3 py-1 rounded-full mb-3 font-medium">
-              নতুন কিডস কালেকশন ২০২৬
-            </span>
-            <h1 class="text-2xl sm:text-4xl font-bold leading-snug mb-2">
-              সোনামণিদের জন্য আরামদায়ক ও স্টাইলিশ পোশাক
-            </h1>
-            <p class="text-blue-100 text-sm sm:text-base">
-              ০ থেকে ১২ বছর বয়সী শিশুদের নরম কটন ফ্রক, টি-শার্ট, রম্পার ও কিডস সেট।
-            </p>
+            <span class="inline-block bg-white/15 text-xs px-3 py-1 rounded-full mb-2.5 font-medium">নতুন কিডস কালেকশন ২০২৬</span>
+            <h1 class="text-2xl sm:text-4xl font-bold leading-snug mb-2">সোনামণিদের জন্য আরামদায়ক ও স্টাইলিশ পোশাক</h1>
+            <p class="text-blue-100 text-sm sm:text-base">০ থেকে ১২ বছর বয়সী শিশুদের নরম কটন ফ্রক, টি-শার্ট, রম্পার ও কিডস সেট।</p>
           </div>
-          <a href="#catalog-section"
-            class="bg-white text-[#1E3A8A] hover:bg-blue-50 font-semibold px-6 py-3 rounded-xl shadow transition text-sm sm:text-base shrink-0">
+          <button onclick="goToCatalog()" class="bg-white text-[#1E3A8A] hover:bg-blue-50 font-semibold px-6 py-2.5 rounded-xl shadow text-sm sm:text-base shrink-0">
             কালেকশন দেখুন
-          </a>
+          </button>
         </div>
       </div>
 
-      <div id="catalog-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div id="catalog-section" class="max-w-7xl mx-auto px-4 sm:px-6 py-7">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
           <div>
             <h2 class="text-xl sm:text-2xl font-bold text-[#1E3A8A]">শিশুদের পোশাক</h2>
-            <p class="text-sm text-gray-500">বয়স অনুযায়ী সঠিক পোশাক বেছে নিন</p>
+            <p class="text-sm text-gray-500">ছবিতে ট্যাপ করে বিস্তারিত দেখুন অথবা বয়স অনুযায়ী বাছাই করুন</p>
           </div>
-
           <div class="flex flex-wrap gap-2" id="age-filters">
-            <button onclick="setAgeFilter('all')" data-age="all"
-              class="age-filter-btn px-4 py-2 rounded-full text-sm font-medium bg-[#1E3A8A] text-white transition">
-              সব বয়স
-            </button>
-            <button onclick="setAgeFilter('0-2')" data-age="0-2"
-              class="age-filter-btn px-4 py-2 rounded-full text-sm font-medium bg-white border border-gray-300 text-gray-700 hover:border-[#1E3A8A] transition">
-              ০–২ বছর (0–2 yrs)
-            </button>
-            <button onclick="setAgeFilter('2-5')" data-age="2-5"
-              class="age-filter-btn px-4 py-2 rounded-full text-sm font-medium bg-white border border-gray-300 text-gray-700 hover:border-[#1E3A8A] transition">
-              ২–৫ বছর (2–5 yrs)
-            </button>
-            <button onclick="setAgeFilter('6-12')" data-age="6-12"
-              class="age-filter-btn px-4 py-2 rounded-full text-sm font-medium bg-white border border-gray-300 text-gray-700 hover:border-[#1E3A8A] transition">
-              ৬–১২ বছর (6–12 yrs)
-            </button>
+            <button onclick="setAgeFilter('all')" data-age="all" class="age-filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-[#1E3A8A] text-white">সব বয়স</button>
+            <button onclick="setAgeFilter('0-2')" data-age="0-2" class="age-filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white border border-gray-300 text-gray-700">০–২ বছর (0–2 yrs)</button>
+            <button onclick="setAgeFilter('2-5')" data-age="2-5" class="age-filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white border border-gray-300 text-gray-700">২–৫ বছর (2–5 yrs)</button>
+            <button onclick="setAgeFilter('6-12')" data-age="6-12" class="age-filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white border border-gray-300 text-gray-700">৬–১২ বছর (6–12 yrs)</button>
           </div>
         </div>
 
-        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
-
-        <div id="empty-products" class="hidden text-center py-16 bg-white rounded-2xl border border-gray-200">
-          <p class="text-gray-500 text-lg">দুঃখিত, এই ক্যাটাগরিতে কোনো পণ্য পাওয়া যায়নি।</p>
-          <button onclick="resetFilters()" class="mt-4 text-[#1E3A8A] font-semibold underline">সব পণ্য দেখুন</button>
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+        <div id="empty-products" class="hidden text-center py-14 bg-white rounded-2xl border border-gray-200">
+          <p class="text-gray-500">কোনো পণ্য পাওয়া যায়নি।</p>
+          <button onclick="resetFilters()" class="mt-3 text-[#1E3A8A] font-semibold underline text-sm">সব পণ্য দেখুন</button>
         </div>
       </div>
     </section>
 
-    <section id="view-login" class="hidden py-14 px-4">
-      <div class="max-w-md mx-auto bg-white rounded-2xl shadow-sm border border-gray-200 p-7 sm:p-8">
+    <section id="view-login" class="hidden py-12 px-4">
+      <div class="max-w-md mx-auto bg-white rounded-2xl shadow-sm border border-gray-200 p-7">
         <div id="account-logged-in" class="hidden text-center space-y-4">
           <div class="w-16 h-16 rounded-full bg-blue-50 text-[#1E3A8A] flex items-center justify-center mx-auto text-2xl font-bold" id="user-avatar-initial">জ</div>
-          <h2 class="text-xl font-bold text-gray-900" id="logged-in-name">ব্যবহারকারী</h2>
+          <h2 class="text-xl font-bold" id="logged-in-name">ব্যবহারকারী</h2>
           <p class="text-sm text-gray-500" id="logged-in-email"></p>
-          <div class="pt-4 flex flex-col gap-3">
-            <button onclick="navigateTo('home')" class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-2.5 rounded-lg transition">
-              কেনাকাটা চালিয়ে যান
-            </button>
-            <button onclick="logoutUser()" class="w-full border border-red-300 text-red-600 hover:bg-red-50 font-medium py-2.5 rounded-lg transition">
-              লগআউট করুন
-            </button>
-          </div>
+          <button onclick="navigateTo('home')" class="w-full bg-[#1E3A8A] text-white font-semibold py-2.5 rounded-lg">কেনাকাটা করুন</button>
+          <button onclick="logoutUser()" class="w-full border border-red-300 text-red-600 font-medium py-2.5 rounded-lg">লগআউট করুন</button>
         </div>
 
         <div id="auth-login-box">
-          <h2 class="text-2xl font-bold text-center text-[#1E3A8A] mb-2">লগইন করুন</h2>
-          <p class="text-center text-sm text-gray-500 mb-6">জিয়া ফ্যাশনে আপনাকে স্বাগতম</p>
-
+          <h2 class="text-2xl font-bold text-center text-[#1E3A8A] mb-5">লগইন করুন</h2>
           <form onsubmit="handleLogin(event)" class="space-y-4">
             <div>
-              <label class="block text-sm font-medium text-gray-700 mb-1">ইমেইল</label>
-              <input type="email" id="login-email" required placeholder="example@mail.com"
-                class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#2563EB]" />
+              <label class="block text-sm font-medium mb-1">ইমেইল</label>
+              <input type="email" id="login-email" required placeholder="example@mail.com" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
             </div>
             <div>
-              <label class="block text-sm font-medium text-gray-700 mb-1">পাসওয়ার্ড</label>
-              <input type="password" id="login-password" required placeholder="••••••••"
-                class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#2563EB]" />
+              <label class="block text-sm font-medium mb-1">পাসওয়ার্ড</label>
+              <input type="password" id="login-password" required placeholder="••••••••" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
             </div>
-            <button type="submit"
-              class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-3 rounded-lg transition shadow-sm">
-              লগইন করুন
-            </button>
+            <p id="login-error" class="hidden text-xs text-red-600 font-medium"></p>
+            <button type="submit" class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-3 rounded-lg">লগইন করুন</button>
           </form>
-
-          <p class="text-center text-sm text-gray-600 mt-6">
-            নতুন?
-            <button onclick="toggleAuthMode('signup')" class="text-[#1E3A8A] font-semibold hover:underline">
-              অ্যাকাউন্ট তৈরি করুন
-            </button>
+          <p class="text-center text-sm text-gray-600 mt-5">
+            নতুন? <button onclick="toggleAuthMode('signup')" class="text-[#1E3A8A] font-semibold hover:underline">অ্যাকাউন্ট তৈরি করুন</button>
           </p>
         </div>
 
         <div id="auth-signup-box" class="hidden">
-          <h2 class="text-2xl font-bold text-center text-[#1E3A8A] mb-2">নতুন অ্যাকাউন্ট</h2>
-          <p class="text-center text-sm text-gray-500 mb-6">সহজেই অর্ডার করতে রেজিস্ট্রেশন করুন</p>
-
+          <h2 class="text-2xl font-bold text-center text-[#1E3A8A] mb-5">নতুন অ্যাকাউন্ট</h2>
           <form onsubmit="handleSignup(event)" class="space-y-4">
             <div>
-              <label class="block text-sm font-medium text-gray-700 mb-1">আপনার নাম</label>
-              <input type="text" id="signup-name" required placeholder="পূর্ণ নাম লিখুন"
-                class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#2563EB]" />
+              <label class="block text-sm font-medium mb-1">আপনার নাম</label>
+              <input type="text" id="signup-name" required placeholder="পূর্ণ নাম" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
             </div>
             <div>
-              <label class="block text-sm font-medium text-gray-700 mb-1">ইমেইল</label>
-              <input type="email" id="signup-email" required placeholder="example@mail.com"
-                class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#2563EB]" />
+              <label class="block text-sm font-medium mb-1">ইমেইল</label>
+              <input type="email" id="signup-email" required placeholder="example@mail.com" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
             </div>
             <div>
-              <label class="block text-sm font-medium text-gray-700 mb-1">পাসওয়ার্ড</label>
-              <input type="password" id="signup-password" required minlength="6" placeholder="কমপক্ষে ৬ অক্ষর"
-                class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#2563EB]" />
+              <label class="block text-sm font-medium mb-1">পাসওয়ার্ড</label>
+              <input type="password" id="signup-password" required minlength="6" placeholder="কমপক্ষে ৬ অক্ষর" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
             </div>
-            <button type="submit"
-              class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-3 rounded-lg transition shadow-sm">
-              অ্যাকাউন্ট তৈরি করুন
-            </button>
+            <p id="signup-error" class="hidden text-xs text-red-600 font-medium"></p>
+            <button type="submit" class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-3 rounded-lg">অ্যাকাউন্ট তৈরি করুন</button>
           </form>
-
-          <p class="text-center text-sm text-gray-600 mt-6">
-            ইতিমধ্যে অ্যাকাউন্ট আছে?
-            <button onclick="toggleAuthMode('login')" class="text-[#1E3A8A] font-semibold hover:underline">
-              লগইন করুন
-            </button>
+          <p class="text-center text-sm text-gray-600 mt-5">
+            অ্যাকাউন্ট আছে? <button onclick="toggleAuthMode('login')" class="text-[#1E3A8A] font-semibold hover:underline">লগইন করুন</button>
           </p>
         </div>
       </div>
     </section>
 
-    <section id="view-admin" class="hidden py-10 px-4 max-w-7xl mx-auto">
-      <div id="admin-gate" class="max-w-md mx-auto bg-white rounded-2xl shadow-sm border border-gray-200 p-8 my-6">
-        <div class="text-center mb-6">
+    <section id="view-admin" class="hidden py-8 px-4 max-w-7xl mx-auto">
+      <div id="admin-gate" class="max-w-md mx-auto bg-white rounded-2xl shadow-sm border border-gray-200 p-7 my-4">
+        <div class="text-center mb-5">
           <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-[#1E3A8A] text-xs font-semibold mb-2">ADMIN PANEL</span>
-          <h2 class="text-2xl font-bold text-gray-900">অ্যাডমিন লগইন</h2>
-          <p class="text-sm text-gray-500 mt-1">ড্যাশবোর্ডে প্রবেশ করতে পাসওয়ার্ড দিন</p>
+          <h2 class="text-2xl font-bold">অ্যাডমিন লগইন</h2>
+          <p class="text-sm text-gray-500 mt-1">পাসওয়ার্ড দিয়ে ড্যাশবোর্ডে প্রবেশ করুন</p>
         </div>
         <form onsubmit="handleAdminLogin(event)" class="space-y-4">
           <div>
-            <label class="block text-sm font-medium text-gray-700 mb-1">অ্যাডমিন পাসওয়ার্ড</label>
-            <input type="password" id="admin-password-input" required placeholder="পাসওয়ার্ড লিখুন"
-              class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#2563EB]" />
-            <p class="text-xs text-gray-400 mt-1.5">ডিফল্ট ডেমো পাসওয়ার্ড: <code class="bg-gray-100 px-1.5 py-0.5 rounded text-gray-700">zia2026</code></p>
+            <label class="block text-sm font-medium mb-1">অ্যাডমিন পাসওয়ার্ড</label>
+            <input type="text" id="admin-password-input" required placeholder="zia2026" autocapitalize="none"
+              class="w-full px-4 py-2.5 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
+            <p class="text-xs text-gray-400 mt-1">পাসওয়ার্ড: <code class="bg-gray-100 px-1.5 py-0.5 rounded text-gray-700">zia2026</code></p>
+            <p id="admin-login-error" class="hidden text-xs text-red-600 font-semibold mt-1.5"></p>
           </div>
-          <button type="submit" class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-3 rounded-lg transition">
-            প্রবেশ করুন
-          </button>
+          <button type="submit" class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-3 rounded-lg">প্রবেশ করুন</button>
         </form>
       </div>
 
-      <div id="admin-dashboard" class="hidden space-y-8">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-6 rounded-2xl border border-gray-200">
+      <div id="admin-dashboard" class="hidden space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white p-5 rounded-2xl border border-gray-200">
           <div>
-            <h2 class="text-2xl font-bold text-[#1E3A8A]">জিয়া ফ্যাশন — অ্যাডমিন ড্যাশবোর্ড</h2>
-            <p class="text-sm text-gray-500">শিশুদের পণ্য এবং কাস্টমার অর্ডার ম্যানেজ করুন</p>
+            <h2 class="text-xl sm:text-2xl font-bold text-[#1E3A8A]">অ্যাডমিন ড্যাশবোর্ড</h2>
+            <p class="text-xs sm:text-sm text-gray-500">পণ্য ও কাস্টমার অর্ডার ম্যানেজ করুন</p>
           </div>
-          <div class="flex gap-3">
-            <button onclick="openProductModal()" class="bg-[#1E3A8A] hover:bg-[#2563EB] text-white px-4 py-2.5 rounded-lg text-sm font-semibold transition">
-              + নতুন পণ্য যোগ করুন
-            </button>
-            <button onclick="adminLogout()" class="border border-gray-300 hover:bg-gray-100 text-gray-700 px-4 py-2.5 rounded-lg text-sm font-medium transition">
-              লগআউট
-            </button>
+          <div class="flex gap-2.5">
+            <button onclick="openProductModal()" class="bg-[#1E3A8A] hover:bg-[#2563EB] text-white px-4 py-2 rounded-lg text-sm font-semibold">+ নতুন পণ্য</button>
+            <button onclick="adminLogout()" class="border border-gray-300 text-gray-700 px-4 py-2 rounded-lg text-sm font-medium">লগআউট</button>
           </div>
         </div>
 
         <div class="flex gap-3 border-b border-gray-200">
-          <button onclick="switchAdminTab('products')" id="tab-btn-products"
-            class="px-5 py-2.5 font-semibold text-sm border-b-2 border-[#1E3A8A] text-[#1E3A8A]">
-            পণ্য তালিকা (<span id="admin-product-count">0</span>)
+          <button onclick="switchAdminTab('products')" id="tab-btn-products" class="px-4 py-2 font-semibold text-sm border-b-2 border-[#1E3A8A] text-[#1E3A8A]">
+            পণ্য (<span id="admin-product-count">0</span>)
           </button>
-          <button onclick="switchAdminTab('orders')" id="tab-btn-orders"
-            class="px-5 py-2.5 font-semibold text-sm border-b-2 border-transparent text-gray-500 hover:text-gray-800">
-            অর্ডার সমূহ (<span id="admin-order-count">0</span>)
+          <button onclick="switchAdminTab('orders')" id="tab-btn-orders" class="px-4 py-2 font-semibold text-sm border-b-2 border-transparent text-gray-500">
+            অর্ডার (<span id="admin-order-count">0</span>)
           </button>
         </div>
 
         <div id="admin-tab-products" class="bg-white rounded-2xl border border-gray-200 overflow-x-auto">
           <table class="w-full text-left border-collapse">
             <thead>
-              <tr class="bg-gray-50 text-gray-600 text-xs uppercase border-b border-gray-200">
-                <th class="py-3.5 px-4">ছবি</th>
-                <th class="py-3.5 px-4">পণ্যের নাম</th>
-                <th class="py-3.5 px-4">বয়স গ্রুপ</th>
-                <th class="py-3.5 px-4">সাইজ</th>
-                <th class="py-3.5 px-4">মূল্য (৳)</th>
-                <th class="py-3.5 px-4 text-right">অ্যাকশন</th>
+              <tr class="bg-gray-50 text-gray-600 text-xs border-b border-gray-200">
+                <th class="py-3 px-3">ছবি</th>
+                <th class="py-3 px-3">নাম</th>
+                <th class="py-3 px-3">বয়স</th>
+                <th class="py-3 px-3">মূল্য</th>
+                <th class="py-3 px-3 text-right">অ্যাকশন</th>
               </tr>
             </thead>
             <tbody id="admin-products-tbody" class="divide-y divide-gray-100 text-sm"></tbody>
           </table>
         </div>
 
-        <div id="admin-tab-orders" class="hidden space-y-4">
-          <div id="admin-orders-list" class="space-y-4"></div>
+        <div id="admin-tab-orders" class="hidden space-y-3">
+          <div id="admin-orders-list" class="space-y-3"></div>
         </div>
       </div>
     </section>
   </main>
 
-  <div id="cart-overlay" class="fixed inset-0 z-50 hidden">
-    <div onclick="toggleCartDrawer(false)" class="absolute inset-0 bg-black/50 transition-opacity"></div>
-    <aside id="cart-drawer" class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col transform translate-x-full transition-transform duration-300">
-      <div class="px-6 py-4 bg-[#1E3A8A] text-white flex items-center justify-between">
-        <h3 class="text-lg font-bold">আপনার শপিং ব্যাগ</h3>
-        <button onclick="toggleCartDrawer(false)" class="p-1 rounded-lg hover:bg-white/15">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
+  <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full overflow-hidden shadow-xl">
+      <div class="relative bg-gray-50 h-64">
+        <img id="detail-img" src="" alt="" class="w-full h-full object-contain p-2" />
+        <button onclick="closeDetailModal()" class="absolute top-3 right-3 bg-white/90 rounded-full w-8 h-8 flex items-center justify-center text-gray-700 font-bold shadow">&times;</button>
       </div>
+      <div class="p-5 space-y-3">
+        <span id="detail-age" class="inline-block bg-blue-50 text-[#1E3A8A] text-xs font-semibold px-2.5 py-0.5 rounded-full"></span>
+        <h3 id="detail-title" class="text-xl font-bold text-gray-900"></h3>
+        <p id="detail-desc" class="text-sm text-gray-600"></p>
+        <div class="flex items-center justify-between pt-2">
+          <span class="text-xl font-bold text-[#1E3A8A]">৳ <span id="detail-price"></span></span>
+          <select id="detail-size" class="text-sm border border-gray-300 rounded-lg px-3 py-1.5"></select>
+        </div>
+        <button onclick="addDetailToCart()" class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-2.5 rounded-xl text-sm">ব্যাগে যোগ করুন</button>
+      </div>
+    </div>
+  </div>
 
-      <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
-
-      <div id="cart-checkout-section" class="border-t border-gray-200 p-6 bg-[#FAF9F6] space-y-4">
-        <div class="flex items-center justify-between text-base font-bold text-gray-900">
+  <div id="cart-overlay" class="fixed inset-0 z-50 hidden">
+    <div onclick="toggleCartDrawer(false)" class="absolute inset-0 bg-black/50"></div>
+    <aside id="cart-drawer" class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col transform translate-x-full transition-transform duration-300">
+      <div class="px-5 py-4 bg-[#1E3A8A] text-white flex items-center justify-between">
+        <h3 class="text-lg font-bold">আপনার শপিং ব্যাগ</h3>
+        <button onclick="toggleCartDrawer(false)" class="text-2xl leading-none px-1">&times;</button>
+      </div>
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+      <div id="cart-checkout-section" class="border-t border-gray-200 p-5 bg-[#FAF9F6] space-y-3">
+        <div class="flex items-center justify-between font-bold">
           <span>মোট মূল্য:</span>
           <span class="text-[#1E3A8A] text-xl">৳ <span id="cart-total-price">0</span></span>
         </div>
-
-        <form id="checkout-form" onsubmit="placeCodOrder(event)" class="space-y-3">
-          <input type="text" id="checkout-name" required placeholder="আপনার পূর্ণ নাম *"
-            class="w-full px-3.5 py-2 text-sm rounded-lg border border-gray-300 bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]" />
-          <input type="tel" id="checkout-phone" required placeholder="মোবাইল নম্বর (যেমন: 017xxxxxxxx) *"
-            class="w-full px-3.5 py-2 text-sm rounded-lg border border-gray-300 bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]" />
-          <textarea id="checkout-address" required rows="2" placeholder="ডেলিভারির সম্পূর্ণ ঠিকানা *"
-            class="w-full px-3.5 py-2 text-sm rounded-lg border border-gray-300 bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]"></textarea>
-
-          <div class="grid grid-cols-1 gap-2.5 pt-1">
-            <button type="submit"
-              class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-2.5 rounded-lg text-sm transition shadow-sm">
-              ক্যাশ অন ডেলিভারি (COD) অর্ডার করুন
-            </button>
-            <button type="button" onclick="orderViaWhatsApp()"
-              class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 rounded-lg text-sm transition flex items-center justify-center gap-2">
-              <span>হোয়াটসঅ্যাপে অর্ডার করুন</span>
-            </button>
-          </div>
+        <form id="checkout-form" onsubmit="placeCodOrder(event)" class="space-y-2.5">
+          <input type="text" id="checkout-name" required placeholder="আপনার পূর্ণ নাম *" class="w-full px-3 py-2 text-sm rounded-lg border border-gray-300 bg-white" />
+          <input type="tel" id="checkout-phone" required placeholder="মোবাইল নম্বর (017xxxxxxxx) *" class="w-full px-3 py-2 text-sm rounded-lg border border-gray-300 bg-white" />
+          <textarea id="checkout-address" required rows="2" placeholder="ডেলিভারির ঠিকানা *" class="w-full px-3 py-2 text-sm rounded-lg border border-gray-300 bg-white"></textarea>
+          <button type="submit" class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-2.5 rounded-lg text-sm">ক্যাশ অন ডেলিভারি (COD) অর্ডার করুন</button>
+          <button type="button" onclick="orderViaWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 rounded-lg text-sm">হোয়াটসঅ্যাপে অর্ডার করুন</button>
         </form>
       </div>
     </aside>
   </div>
 
   <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4">
-    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-xl max-h-[90vh] overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-5 shadow-xl max-h-[90vh] overflow-y-auto">
       <div class="flex items-center justify-between mb-4">
-        <h3 id="product-modal-title" class="text-xl font-bold text-[#1E3A8A]">নতুন পণ্য যোগ করুন</h3>
-        <button onclick="closeProductModal()" class="text-gray-400 hover:text-gray-700 text-2xl leading-none">&times;</button>
+        <h3 id="product-modal-title" class="text-lg font-bold text-[#1E3A8A]">নতুন পণ্য যোগ করুন</h3>
+        <button onclick="closeProductModal()" class="text-gray-400 text-2xl">&times;</button>
       </div>
-
-      <form onsubmit="saveProductFromAdmin(event)" class="space-y-4">
+      <form onsubmit="saveProductFromAdmin(event)" class="space-y-3.5">
         <input type="hidden" id="edit-product-id" />
         <div>
-          <label class="block text-sm font-medium text-gray-700 mb-1">পণ্যের নাম *</label>
-          <input type="text" id="prod-title" required placeholder="যেমন: কিডস কটন ফ্লোরাল ফ্রক"
-            class="w-full px-3.5 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
+          <label class="block text-sm font-medium mb-1">পণ্যের নাম *</label>
+          <input type="text" id="prod-title" required class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm" />
         </div>
-        <div class="grid grid-cols-2 gap-4">
+        <div class="grid grid-cols-2 gap-3">
           <div>
-            <label class="block text-sm font-medium text-gray-700 mb-1">বয়স গ্রুপ *</label>
-            <select id="prod-age" required class="w-full px-3.5 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none">
-              <option value="0-2">০–২ বছর (0–2 yrs)</option>
-              <option value="2-5">২–৫ বছর (2–5 yrs)</option>
-              <option value="6-12">৬–১২ বছর (6–12 yrs)</option>
+            <label class="block text-sm font-medium mb-1">বয়স গ্রুপ *</label>
+            <select id="prod-age" class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm">
+              <option value="0-2">০–২ বছর</option>
+              <option value="2-5">২–৫ বছর</option>
+              <option value="6-12">৬–১২ বছর</option>
             </select>
           </div>
           <div>
-            <label class="block text-sm font-medium text-gray-700 mb-1">মূল্য (৳) *</label>
-            <input type="number" id="prod-price" required min="1" placeholder="650"
-              class="w-full px-3.5 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
+            <label class="block text-sm font-medium mb-1">মূল্য (৳) *</label>
+            <input type="number" id="prod-price" required min="1" class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm" />
           </div>
         </div>
         <div>
-          <label class="block text-sm font-medium text-gray-700 mb-1">সাইজসমূহ (কমা দিয়ে আলাদা করুন) *</label>
-          <input type="text" id="prod-sizes" required placeholder="6-12M, 1-2Y, 2-3Y"
-            class="w-full px-3.5 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none" />
+          <label class="block text-sm font-medium mb-1">সাইজসমূহ (কমা দিয়ে) *</label>
+          <input type="text" id="prod-sizes" required class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm" />
         </div>
         <div>
-          <label class="block text-sm font-medium text-gray-700 mb-1">পণ্যের ছবি আপলোড করুন</label>
-          <input type="file" id="prod-image-file" accept="image/*" onchange="handleImageUpload(event)"
-            class="w-full text-sm text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-blue-50 file:text-[#1E3A8A] file:font-semibold hover:file:bg-blue-100" />
+          <label class="block text-sm font-medium mb-1">ছবি আপলোড</label>
+          <input type="file" id="prod-image-file" accept="image/*" onchange="handleImageUpload(event)" class="w-full text-xs text-gray-600" />
           <input type="hidden" id="prod-image-data" />
-          <div id="prod-image-preview" class="mt-2 hidden">
-            <img src="" alt="Preview" class="h-24 w-24 object-cover rounded-lg border" />
-          </div>
+          <div id="prod-image-preview" class="mt-2 hidden"><img src="" class="h-20 w-20 object-cover rounded-lg border" /></div>
         </div>
         <div>
-          <label class="block text-sm font-medium text-gray-700 mb-1">বিবরণ</label>
-          <textarea id="prod-desc" rows="2" placeholder="শিশুদের আরামদায়ক ১০০% কটন কাপড়..."
-            class="w-full px-3.5 py-2 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#2563EB] focus:outline-none"></textarea>
+          <label class="block text-sm font-medium mb-1">বিবরণ</label>
+          <textarea id="prod-desc" rows="2" class="w-full px-3 py-2 rounded-lg border border-gray-300 text-sm"></textarea>
         </div>
-        <div class="flex justify-end gap-3 pt-2">
-          <button type="button" onclick="closeProductModal()" class="px-4 py-2 rounded-lg border border-gray-300 text-gray-700 text-sm">বাতিল</button>
-          <button type="submit" class="px-5 py-2 rounded-lg bg-[#1E3A8A] hover:bg-[#2563EB] text-white text-sm font-semibold">সংরক্ষণ করুন</button>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" onclick="closeProductModal()" class="px-4 py-2 rounded-lg border text-sm">বাতিল</button>
+          <button type="submit" class="px-5 py-2 rounded-lg bg-[#1E3A8A] text-white text-sm font-semibold">সংরক্ষণ করুন</button>
         </div>
       </form>
     </div>
   </div>
 
   <div id="cookie-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4">
-    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl space-y-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl space-y-3">
       <h3 class="text-lg font-bold text-[#1E3A8A]">কুকি নোটিস</h3>
-      <p class="text-sm text-gray-600 leading-relaxed">
-        জিয়া ফ্যাশন আপনার ব্রাউজিং অভিজ্ঞতা উন্নত করতে, শপিং ব্যাগের পণ্য সংরক্ষণ করতে এবং দ্রুত চেকআউট সুবিধা দিতে ব্রাউজারের লোকাল স্টোরেজ ও প্রয়োজনীয় কুকি ব্যবহার করে।
-      </p>
+      <p class="text-sm text-gray-600">জিয়া ফ্যাশন আপনার শপিং ব্যাগের পণ্য সংরক্ষণ ও দ্রুত চেকআউট সুবিধার জন্য ব্রাউজারের লোকাল স্টোরেজ ব্যবহার করে।</p>
       <div class="text-right">
-        <button onclick="document.getElementById('cookie-modal').classList.add('hidden'); document.getElementById('cookie-modal').classList.remove('flex');"
-          class="bg-[#1E3A8A] text-white px-5 py-2 rounded-lg text-sm font-semibold">
-          বুঝেছি
-        </button>
+        <button onclick="toggleCookieModal(false)" class="bg-[#1E3A8A] text-white px-5 py-2 rounded-lg text-sm font-semibold">বুঝেছি</button>
       </div>
     </div>
   </div>
 
-  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden bg-gray-900 text-white px-5 py-2.5 rounded-full text-sm shadow-lg transition"></div>
+  <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden bg-gray-900 text-white px-5 py-2.5 rounded-full text-sm shadow-lg"></div>
 
-  <footer class="bg-[#1E3A8A] text-white mt-12">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col md:flex-row justify-between gap-8">
-      <div class="space-y-2">
+  <footer class="bg-[#1E3A8A] text-white mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-9 flex flex-col md:flex-row justify-between gap-6">
+      <div class="space-y-1.5">
         <h3 class="text-xl font-bold">জিয়া ফ্যাশন</h3>
         <p class="text-blue-100 text-sm">আপনার স্টাইল, আপনার পরিচয়।</p>
         <p class="pt-1 text-sm">
-          <a href="https://wa.me/8801715227286" target="_blank" rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 text-white hover:text-blue-200 underline underline-offset-4 transition">
-            হোয়াটসঅ্যাপে যোগাযোগ: +880 1715-227286
-          </a>
+          <a href="https://wa.me/8801715227286" target="_blank" class="underline underline-offset-4">হোয়াটসঅ্যাপে যোগাযোগ: +880 1715-227286</a>
         </p>
       </div>
-
-      <div class="flex flex-col md:items-end justify-between gap-4">
+      <div class="flex flex-col md:items-end justify-between gap-3">
         <div class="flex flex-wrap gap-5 text-sm font-medium">
-          <a href="#/" onclick="navigateTo('home'); return false;" class="hover:text-blue-200 transition">সব পণ্য</a>
-          <a href="#/admin" onclick="navigateTo('admin'); return false;" class="hover:text-blue-200 transition">অ্যাডমিন লগইন</a>
-          <button onclick="document.getElementById('cookie-modal').classList.remove('hidden'); document.getElementById('cookie-modal').classList.add('flex');"
-            class="hover:text-blue-200 transition">কুকি নোটিস</button>
+          <a href="#/" onclick="goToCatalog(); return false;" class="hover:text-blue-200">সব পণ্য</a>
+          <a href="#/admin" onclick="navigateTo('admin'); return false;" class="hover:text-blue-200">অ্যাডমিন লগইন</a>
+          <button onclick="toggleCookieModal(true)" class="hover:text-blue-200">কুকি নোটিস</button>
         </div>
         <p class="text-xs text-blue-200">© ২০২৬ জিয়া ফ্যাশন (ZIA FASHION)। সর্বস্বত্ব সংরক্ষিত।</p>
       </div>
@@ -444,27 +342,20 @@
   </footer>
 
   <script>
-    function makeClothingSvg(bgHex, accentHex, label, type) {
-      let shape = '';
-      if (type === 'frock') {
-        shape = `<path d="M85 45 L115 45 L125 75 L145 145 L55 145 L75 75 Z" fill="${accentHex}"/><circle cx="100" cy="60" r="8" fill="#fff" opacity="0.7"/>`;
-      } else if (type === 'romper') {
-        shape = `<path d="M75 45 L125 45 L135 80 L120 85 L120 140 L103 140 L103 115 L97 115 L97 140 L80 140 L80 85 L65 80 Z" fill="${accentHex}"/>`;
-      } else if (type === 'tshirt') {
-        shape = `<path d="M75 45 L125 45 L150 70 L135 90 L125 80 L125 145 L75 145 L75 80 L65 90 L50 70 Z" fill="${accentHex}"/>`;
-      } else {
-        shape = `<rect x="70" y="42" width="60" height="52" rx="6" fill="${accentHex}"/><rect x="74" y="98" width="23" height="46" rx="4" fill="#1E3A8A"/><rect x="103" y="98" width="23" height="46" rx="4" fill="#1E3A8A"/>`;
-      }
-      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190"><rect width="200" height="190" fill="${bgHex}"/>${shape}<text x="100" y="174" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">${label}</text></svg>`;
-      return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+    function makeClothingSvg(bg, fg, label, type) {
+      let s = `<rect x="70" y="42" width="60" height="52" rx="6" fill="${fg}"/><rect x="74" y="98" width="23" height="46" rx="4" fill="#1E3A8A"/><rect x="103" y="98" width="23" height="46" rx="4" fill="#1E3A8A"/>`;
+      if (type === 'frock') s = `<path d="M85 45 L115 45 L125 75 L145 145 L55 145 L75 75 Z" fill="${fg}"/>`;
+      else if (type === 'romper') s = `<path d="M75 45 L125 45 L135 80 L120 85 L120 140 L103 140 L103 115 L97 115 L97 140 L80 140 L80 85 L65 80 Z" fill="${fg}"/>`;
+      else if (type === 'tshirt') s = `<path d="M75 45 L125 45 L150 70 L135 90 L125 80 L125 145 L75 145 L75 80 L65 90 L50 70 Z" fill="${fg}"/>`;
+      return 'data:image/svg+xml;utf8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190"><rect width="200" height="190" fill="${bg}"/>${s}<text x="100" y="174" font-family="sans-serif" font-size="11" fill="#374151" text-anchor="middle">${label}</text></svg>`);
     }
 
     const DEFAULT_PRODUCTS = [
       { id: 'p1', title: 'বেবি সফট কটন রম্পার', ageGroup: '0-2', price: 550, sizes: ['0-6M', '6-12M', '1-2Y'], desc: 'নবজাতক ও ছোট শিশুদের জন্য ১০০% নরম অর্গানিক কটন রম্পার।', image: makeClothingSvg('#EFF6FF', '#2563EB', 'Kids Romper', 'romper') },
-      { id: 'p2', title: 'প্রিন্সেস ফ্লোরাল কটন ফ্রক', ageGroup: '2-5', price: 890, sizes: ['2-3Y', '3-4Y', '4-5Y'], desc: 'হালকা ও আরামদায়ক সামার ফ্লোরাল ফ্রক, উৎসব ও প্রতিদিনের ব্যবহারের উপযোগী।', image: makeClothingSvg('#FEF2F2', '#EC4899', 'Kids Frock', 'frock') },
-      { id: 'p3', title: 'কিডস ডাইনোসর গ্রাফিক টি-শার্ট', ageGroup: '2-5', price: 450, sizes: ['2-3Y', '3-4Y', '4-5Y'], desc: 'রঙিন প্রিন্টের ব্রিদেবল কটন টি-শার্ট।', image: makeClothingSvg('#ECFDF5', '#10B981', 'Kids T-Shirt', 'tshirt') },
+      { id: 'p2', title: 'প্রিন্সেস ফ্লোরাল কটন ফ্রক', ageGroup: '2-5', price: 890, sizes: ['2-3Y', '3-4Y', '4-5Y'], desc: 'হালকা ও আরামদায়ক সামার ফ্রক, উৎসব ও প্রতিদিনের ব্যবহারের উপযোগী।', image: makeClothingSvg('#FEF2F2', '#EC4899', 'Kids Frock', 'frock') },
+      { id: 'p3', title: 'কিডস ডাইনোসর টি-শার্ট', ageGroup: '2-5', price: 450, sizes: ['2-3Y', '3-4Y', '4-5Y'], desc: 'রঙিন প্রিন্টের ব্রিদেবল কটন টি-শার্ট।', image: makeClothingSvg('#ECFDF5', '#10B981', 'Kids T-Shirt', 'tshirt') },
       { id: 'p4', title: 'বয়েজ সামার টু-পিস সেট', ageGroup: '6-12', price: 1150, sizes: ['6-7Y', '8-9Y', '10-12Y'], desc: 'শার্ট ও শর্টসের স্টাইলিশ ম্যাচিং কিডস সেট।', image: makeClothingSvg('#F5F3FF', '#6366F1', 'Kids Set', 'set') },
-      { id: 'p5', title: 'বেবি গার্ল স্মোকিং ফ্রক সেট', ageGroup: '0-2', price: 750, sizes: ['3-6M', '6-12M', '1-2Y'], desc: 'হাতে করা স্মোকিং ডিজাইনের আরামদায়ক বেবি ফ্রক।', image: makeClothingSvg('#FFFBEB', '#F59E0B', 'Baby Frock', 'frock') },
+      { id: 'p5', title: 'বেবি গার্ল স্মোকিং ফ্রক', ageGroup: '0-2', price: 750, sizes: ['3-6M', '6-12M', '1-2Y'], desc: 'আরামদায়ক স্মোকিং ডিজাইনের বেবি ফ্রক।', image: makeClothingSvg('#FFFBEB', '#F59E0B', 'Baby Frock', 'frock') },
       { id: 'p6', title: 'জুনিয়র পোলো টি-শার্ট', ageGroup: '6-12', price: 680, sizes: ['6-8Y', '8-10Y', '10-12Y'], desc: 'প্রিমিয়াম কটন পিকে পোলো টি-শার্ট।', image: makeClothingSvg('#EFF6FF', '#1E3A8A', 'Junior Polo', 'tshirt') }
     ];
 
@@ -474,10 +365,9 @@
     let users = JSON.parse(localStorage.getItem('zia_users')) || [];
     let currentUser = JSON.parse(localStorage.getItem('zia_current_user')) || null;
     let isAdminAuth = sessionStorage.getItem('zia_admin_auth') === 'true';
-
     let currentAgeFilter = 'all';
     let currentSearchQuery = '';
-    const WHATSAPP_NUMBER = '8801715227286';
+    let activeDetailId = null;
 
     function saveState() {
       localStorage.setItem('zia_products', JSON.stringify(products));
@@ -487,226 +377,382 @@
       localStorage.setItem('zia_current_user', JSON.stringify(currentUser));
     }
 
-    function escapeHtml(str) {
-      return String(str ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    function esc(s) {
+      return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
     }
 
     function showToast(msg) {
       const t = document.getElementById('toast');
       t.textContent = msg;
       t.classList.remove('hidden');
-      clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => t.classList.add('hidden'), 2800);
+      clearTimeout(window._tt);
+      window._tt = setTimeout(() => t.classList.add('hidden'), 2600);
+    }
+
+    function toggleCookieModal(open) {
+      const m = document.getElementById('cookie-modal');
+      m.classList.toggle('hidden', !open);
+      m.classList.toggle('flex', open);
+    }
+
+    function goToCatalog() {
+      navigateTo('home');
+      setTimeout(() => document.getElementById('catalog-section')?.scrollIntoView({ behavior: 'smooth' }), 60);
     }
 
     function navigateTo(view) {
-      ['home', 'login', 'admin'].forEach(v => document.getElementById(`view-${v}`).classList.add('hidden'));
-      document.getElementById(`view-${view}`).classList.remove('hidden');
-      if (view === 'admin') {
-        window.location.hash = '#/admin';
-        renderAdminView();
-      } else if (view === 'login') {
-        window.location.hash = '#/login';
-        renderAuthView();
-      } else {
-        window.location.hash = '#/';
-        renderProducts();
-      }
+      ['home', 'login', 'admin'].forEach(v => document.getElementById('view-' + v).classList.add('hidden'));
+      document.getElementById('view-' + view).classList.remove('hidden');
+      const targetHash = view === 'admin' ? '#/admin' : (view === 'login' ? '#/login' : '#/');
+      if (window.location.hash !== targetHash) window.location.hash = targetHash;
+      if (view === 'admin') renderAdminView();
+      else if (view === 'login') renderAuthView();
+      else renderProducts();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function checkInitialRoute() {
-      const path = window.location.pathname;
-      const hash = window.location.hash;
-      if (path.endsWith('/admin') || hash === '#/admin') navigateTo('admin');
-      else if (hash === '#/login') navigateTo('login');
+    function checkRoute() {
+      const h = window.location.hash;
+      if (h === '#/admin' || window.location.pathname.endsWith('/admin')) navigateTo('admin');
+      else if (h === '#/login') navigateTo('login');
       else navigateTo('home');
     }
 
     function toggleSearchBar() {
-      const bar = document.getElementById('search-bar-container');
-      bar.classList.toggle('hidden');
-      if (!bar.classList.contains('hidden')) document.getElementById('search-input').focus();
+      const b = document.getElementById('search-bar-container');
+      b.classList.toggle('hidden');
+      if (!b.classList.contains('hidden')) document.getElementById('search-input').focus();
     }
 
-    function handleSearch(val) {
-      currentSearchQuery = val.trim().toLowerCase();
-      navigateTo('home');
-    }
-
-    function clearSearch() {
-      document.getElementById('search-input').value = '';
-      currentSearchQuery = '';
-      document.getElementById('search-bar-container').classList.add('hidden');
-      renderProducts();
-    }
+    function handleSearch(v) { currentSearchQuery = v.trim().toLowerCase(); navigateTo('home'); }
+    function clearSearch() { document.getElementById('search-input').value = ''; currentSearchQuery = ''; document.getElementById('search-bar-container').classList.add('hidden'); renderProducts(); }
 
     function setAgeFilter(age) {
       currentAgeFilter = age;
-      document.querySelectorAll('.age-filter-btn').forEach(btn => {
-        btn.className = btn.dataset.age === age
-          ? 'age-filter-btn px-4 py-2 rounded-full text-sm font-medium bg-[#1E3A8A] text-white transition'
-          : 'age-filter-btn px-4 py-2 rounded-full text-sm font-medium bg-white border border-gray-300 text-gray-700 hover:border-[#1E3A8A] transition';
+      document.querySelectorAll('.age-filter-btn').forEach(b => {
+        b.className = b.dataset.age === age
+          ? 'age-filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-[#1E3A8A] text-white'
+          : 'age-filter-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-white border border-gray-300 text-gray-700';
       });
       renderProducts();
     }
 
-    function resetFilters() {
-      currentSearchQuery = '';
-      document.getElementById('search-input').value = '';
-      setAgeFilter('all');
-    }
-
-    function ageLabel(code) {
-      if (code === '0-2') return '০–২ বছর';
-      if (code === '2-5') return '২–৫ বছর';
-      return '৬–১২ বছর';
-    }
+    function resetFilters() { currentSearchQuery = ''; document.getElementById('search-input').value = ''; setAgeFilter('all'); }
+    function ageLabel(c) { return c === '0-2' ? '০–২ বছর' : (c === '2-5' ? '২–৫ বছর' : '৬–১২ বছর'); }
 
     function renderProducts() {
       const grid = document.getElementById('product-grid');
       const empty = document.getElementById('empty-products');
-      const filtered = products.filter(p => {
-        const matchAge = currentAgeFilter === 'all' || p.ageGroup === currentAgeFilter;
-        const matchQuery = !currentSearchQuery || p.title.toLowerCase().includes(currentSearchQuery) || (p.desc && p.desc.toLowerCase().includes(currentSearchQuery));
-        return matchAge && matchQuery;
-      });
-
-      if (filtered.length === 0) {
-        grid.innerHTML = '';
-        empty.classList.remove('hidden');
-        return;
-      }
-
+      const list = products.filter(p => (currentAgeFilter === 'all' || p.ageGroup === currentAgeFilter) && (!currentSearchQuery || p.title.toLowerCase().includes(currentSearchQuery) || (p.desc || '').toLowerCase().includes(currentSearchQuery)));
+      if (!list.length) { grid.innerHTML = ''; empty.classList.remove('hidden'); return; }
       empty.classList.add('hidden');
-      grid.innerHTML = filtered.map(p => {
-        const sizeOptions = (p.sizes || ['Standard']).map((s, idx) => `<option value="${escapeHtml(s)}" ${idx === 0 ? 'selected' : ''}>${escapeHtml(s)}</option>`).join('');
-        return `
-          <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-xs hover:shadow-md transition flex flex-col">
-            <div class="relative bg-gray-50 aspect-[4/3] overflow-hidden">
-              <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" class="w-full h-full object-cover" />
-              <span class="absolute top-3 left-3 bg-white/90 backdrop-blur text-[#1E3A8A] text-xs font-semibold px-2.5 py-1 rounded-full shadow-xs">${ageLabel(p.ageGroup)}</span>
+      grid.innerHTML = list.map(p => {
+        const opts = (p.sizes || ['Standard']).map((s, i) => `<option value="${esc(s)}" ${i===0?'selected':''}>${esc(s)}</option>`).join('');
+        return `<div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm flex flex-col">
+          <div onclick="openDetail('${esc(p.id)}')" class="relative bg-gray-50 aspect-[4/3] cursor-pointer overflow-hidden">
+            <img src="${esc(p.image)}" alt="${esc(p.title)}" class="w-full h-full object-cover" />
+            <span class="absolute top-2.5 left-2.5 bg-white/90 text-[#1E3A8A] text-xs font-semibold px-2.5 py-0.5 rounded-full">${ageLabel(p.ageGroup)}</span>
+          </div>
+          <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+            <div onclick="openDetail('${esc(p.id)}')" class="cursor-pointer">
+              <h3 class="font-bold text-gray-900 text-base">${esc(p.title)}</h3>
+              <p class="text-xs text-gray-500 mt-1">${esc(p.desc || '')}</p>
             </div>
-            <div class="p-4 flex-1 flex flex-col justify-between gap-3">
-              <div>
-                <h3 class="font-bold text-gray-900 text-base leading-snug">${escapeHtml(p.title)}</h3>
-                <p class="text-xs text-gray-500 mt-1 line-clamp-2">${escapeHtml(p.desc || '')}</p>
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between">
+                <span class="text-lg font-bold text-[#1E3A8A]">৳ ${Number(p.price)}</span>
+                <select id="size-select-${esc(p.id)}" class="text-xs border border-gray-300 rounded-md px-2 py-1 bg-white">${opts}</select>
               </div>
-              <div class="space-y-3 pt-2">
-                <div class="flex items-center justify-between gap-2">
-                  <span class="text-lg font-bold text-[#1E3A8A]">৳ ${Number(p.price).toLocaleString('en-US')}</span>
-                  <div class="flex items-center gap-1.5">
-                    <label class="text-xs text-gray-500">সাইজ:</label>
-                    <select id="size-select-${escapeHtml(p.id)}" class="text-xs border border-gray-300 rounded-md px-2 py-1 bg-white focus:outline-none focus:ring-1 focus:ring-[#2563EB]">${sizeOptions}</select>
-                  </div>
-                </div>
-                <button onclick="addToCart('${escapeHtml(p.id)}')" class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-2.5 rounded-xl text-sm transition">ব্যাগে যোগ করুন</button>
-              </div>
+              <button onclick="addToCart('${esc(p.id)}')" class="w-full bg-[#1E3A8A] hover:bg-[#2563EB] text-white font-semibold py-2.5 rounded-xl text-sm">ব্যাগে যোগ করুন</button>
             </div>
-          </div>`;
+          </div>
+        </div>`;
       }).join('');
     }
 
-    function addToCart(productId) {
-      const prod = products.find(p => p.id === productId);
-      if (!prod) return;
-      const sizeEl = document.getElementById(`size-select-${productId}`);
-      const selectedSize = sizeEl ? sizeEl.value : (prod.sizes?.[0] || 'Standard');
-      const existing = cart.find(item => item.productId === productId && item.size === selectedSize);
-      if (existing) existing.qty += 1;
-      else cart.push({ productId: prod.id, title: prod.title, price: Number(prod.price), image: prod.image, size: selectedSize, qty: 1 });
-      saveState();
-      updateCartUI();
-      showToast(`"${prod.title}" ব্যাগে যোগ হয়েছে`);
+    function openDetail(id) {
+      const p = products.find(x => x.id === id);
+      if (!p) return;
+      activeDetailId = id;
+      document.getElementById('detail-img').src = p.image;
+      document.getElementById('detail-age').textContent = ageLabel(p.ageGroup);
+      document.getElementById('detail-title').textContent = p.title;
+      document.getElementById('detail-desc').textContent = p.desc || '';
+      document.getElementById('detail-price').textContent = p.price;
+      document.getElementById('detail-size').innerHTML = (p.sizes || ['Standard']).map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join('');
+      const m = document.getElementById('detail-modal');
+      m.classList.remove('hidden'); m.classList.add('flex');
     }
 
-    function updateCartQty(index, delta) {
-      if (!cart[index]) return;
-      cart[index].qty += delta;
-      if (cart[index].qty <= 0) cart.splice(index, 1);
-      saveState();
-      updateCartUI();
+    function closeDetailModal() {
+      const m = document.getElementById('detail-modal');
+      m.classList.add('hidden'); m.classList.remove('flex');
     }
 
-    function removeFromCart(index) {
-      cart.splice(index, 1);
-      saveState();
-      updateCartUI();
+    function addDetailToCart() {
+      if (!activeDetailId) return;
+      const sz = document.getElementById('detail-size').value;
+      addToCart(activeDetailId, sz);
+      closeDetailModal();
     }
+
+    function addToCart(id, forceSize = null) {
+      const p = products.find(x => x.id === id);
+      if (!p) return;
+      const sz = forceSize || document.getElementById('size-select-' + id)?.value || (p.sizes?.[0] || 'Standard');
+      const ex = cart.find(i => i.productId === id && i.size === sz);
+      if (ex) ex.qty += 1;
+      else cart.push({ productId: p.id, title: p.title, price: Number(p.price), image: p.image, size: sz, qty: 1 });
+      saveState(); updateCartUI(); showToast(`"${p.title}" ব্যাগে যোগ হয়েছে`);
+    }
+
+    function updateCartQty(idx, d) {
+      cart[idx].qty += d;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      saveState(); updateCartUI();
+    }
+
+    function removeFromCart(idx) { cart.splice(idx, 1); saveState(); updateCartUI(); }
 
     function updateCartUI() {
-      const totalItems = cart.reduce((sum, i) => sum + i.qty, 0);
-      const totalPrice = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
-      document.getElementById('cart-count').textContent = totalItems;
-      document.getElementById('cart-total-price').textContent = totalPrice.toLocaleString('en-US');
-      const container = document.getElementById('cart-items-container');
-      const checkoutBox = document.getElementById('cart-checkout-section');
-
-      if (cart.length === 0) {
-        container.innerHTML = `<div class="text-center py-16 text-gray-500"><p class="text-base font-medium">আপনার শপিং ব্যাগ খালি</p><p class="text-xs mt-1">শিশুদের পছন্দের পোশাক ব্যাগে যোগ করুন</p></div>`;
-        checkoutBox.classList.add('hidden');
-        return;
+      document.getElementById('cart-count').textContent = cart.reduce((s, i) => s + i.qty, 0);
+      document.getElementById('cart-total-price').textContent = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const box = document.getElementById('cart-items-container');
+      const chk = document.getElementById('cart-checkout-section');
+      if (!cart.length) {
+        box.innerHTML = `<div class="text-center py-14 text-gray-500">আপনার শপিং ব্যাগ খালি</div>`;
+        chk.classList.add('hidden'); return;
       }
-
-      checkoutBox.classList.remove('hidden');
-      container.innerHTML = cart.map((item, idx) => `
-        <div class="flex gap-3 bg-white border border-gray-200 rounded-xl p-3">
-          <img src="${escapeHtml(item.image)}" alt="" class="w-16 h-16 rounded-lg object-cover bg-gray-50 shrink-0" />
+      chk.classList.remove('hidden');
+      box.innerHTML = cart.map((i, idx) => `
+        <div class="flex gap-3 border rounded-xl p-3">
+          <img src="${esc(i.image)}" class="w-16 h-16 rounded-lg object-cover bg-gray-50 shrink-0" />
           <div class="flex-1 min-w-0">
-            <h4 class="font-semibold text-sm text-gray-900 truncate">${escapeHtml(item.title)}</h4>
-            <p class="text-xs text-gray-500">সাইজ: ${escapeHtml(item.size)} • ৳ ${item.price}</p>
+            <h4 class="font-semibold text-sm truncate">${esc(i.title)}</h4>
+            <p class="text-xs text-gray-500">সাইজ: ${esc(i.size)} • ৳ ${i.price}</p>
             <div class="flex items-center justify-between mt-2">
-              <div class="flex items-center border border-gray-300 rounded-lg">
-                <button onclick="updateCartQty(${idx}, -1)" class="px-2 py-0.5 text-sm font-bold text-gray-600 hover:bg-gray-100">-</button>
-                <span class="px-2.5 text-xs font-semibold">${item.qty}</span>
-                <button onclick="updateCartQty(${idx}, 1)" class="px-2 py-0.5 text-sm font-bold text-gray-600 hover:bg-gray-100">+</button>
+              <div class="flex items-center border rounded-lg">
+                <button onclick="updateCartQty(${idx},-1)" class="px-2 py-0.5 text-sm font-bold">-</button>
+                <span class="px-2 text-xs font-semibold">${i.qty}</span>
+                <button onclick="updateCartQty(${idx},1)" class="px-2 py-0.5 text-sm font-bold">+</button>
               </div>
-              <button onclick="removeFromCart(${idx})" class="text-xs text-red-500 hover:underline">বাদ দিন</button>
+              <button onclick="removeFromCart(${idx})" class="text-xs text-red-500">বাদ দিন</button>
             </div>
           </div>
         </div>`).join('');
     }
 
     function toggleCartDrawer(open) {
-      const overlay = document.getElementById('cart-overlay');
-      const drawer = document.getElementById('cart-drawer');
-      if (open) {
-        updateCartUI();
-        overlay.classList.remove('hidden');
-        setTimeout(() => drawer.classList.remove('translate-x-full'), 10);
-      } else {
-        drawer.classList.add('translate-x-full');
-        setTimeout(() => overlay.classList.add('hidden'), 300);
-      }
+      const ov = document.getElementById('cart-overlay');
+      const dr = document.getElementById('cart-drawer');
+      if (open) { updateCartUI(); ov.classList.remove('hidden'); setTimeout(() => dr.classList.remove('translate-x-full'), 10); }
+      else { dr.classList.add('translate-x-full'); setTimeout(() => ov.classList.add('hidden'), 300); }
     }
 
     function placeCodOrder(e) {
       e.preventDefault();
-      if (cart.length === 0) return;
-      const name = document.getElementById('checkout-name').value.trim();
-      const phone = document.getElementById('checkout-phone').value.trim();
-      const address = document.getElementById('checkout-address').value.trim();
-      const total = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
-      const newOrder = { id: 'ORD-' + Date.now().toString().slice(-6), customerName: name, phone, address, method: 'Cash on Delivery (COD)', items: [...cart], total, status: 'নতুন অর্ডার', createdAt: new Date().toLocaleString('bn-BD') };
-      orders.unshift(newOrder);
-      cart = [];
-      saveState();
-      updateCartUI();
-      document.getElementById('checkout-form').reset();
-      toggleCartDrawer(false);
-      showToast(`ধন্যবাদ! আপনার অর্ডার (${newOrder.id}) গ্রহণ করা হয়েছে।`);
+      if (!cart.length) return;
+      const ord = {
+        id: 'ORD-' + Date.now().toString().slice(-6),
+        customerName: document.getElementById('checkout-name').value.trim(),
+        phone: document.getElementById('checkout-phone').value.trim(),
+        address: document.getElementById('checkout-address').value.trim(),
+        items: [...cart],
+        total: cart.reduce((s, i) => s + i.price * i.qty, 0),
+        status: 'নতুন অর্ডার',
+        createdAt: new Date().toLocaleString('bn-BD')
+      };
+      orders.unshift(ord); cart = []; saveState(); updateCartUI();
+      document.getElementById('checkout-form').reset(); toggleCartDrawer(false);
+      showToast(`অর্ডার (${ord.id}) সফলভাবে গ্রহণ করা হয়েছে!`);
     }
 
     function orderViaWhatsApp() {
-      if (cart.length === 0) return;
-      const name = document.getElementById('checkout-name').value.trim() || 'প্রদান করা হয়নি';
-      const phone = document.getElementById('checkout-phone').value.trim() || 'প্রদান করা হয়নি';
-      const address = document.getElementById('checkout-address').value.trim() || 'প্রদান করা হয়নি';
-      const total = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
-      const itemLines = cart.map((i, idx) => `${idx + 1}. ${i.title} (সাইজ: ${i.size}) x ${i.qty} = ৳${i.price * i.qty}`).join('\n');
-      const message = `আসসালামু আলাইকুম, আমি জিয়া ফ্যাশন থেকে অর্ডার করতে চাই:\n\n${itemLines}\n\nমোট: ৳${total}\nনাম: ${name}\nফোন: ${phone}\nঠিকানা: ${address}`;
-      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, '_blank');
+      if (!cart.length) return;
+      const n = document.getElementById('checkout-name').value.trim() || 'দেওয়া হয়নি';
+      const p = document.getElementById('checkout-phone').value.trim() || 'দেওয়া হয়নি';
+      const a = document.getElementById('checkout-address').value.trim() || 'দেওয়া হয়নি';
+      const t = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const lines = cart.map((i, x) => `${x + 1}. ${i.title} (${i.size}) x${i.qty} = ৳${i.price * i.qty}`).join('\n');
+      window.open(`https://wa.me/8801715227286?text=${encodeURIComponent(`আসসালামু আলাইকুম, আমি জিয়া ফ্যাশন থেকে অর্ডার করতে চাই:\n\n${lines}\n\nমোট: ৳${t}\nনাম: ${n}\nফোন: ${p}\nঠিকানা: ${a}`)}`, '_blank');
     }
 
-    function toggleAuthMode(mode) {
-      document.getElementById('auth-login-box').classList.toggle('hidden', mode === 'signup');
+    function toggleAuthMode(m) {
+      document.getElementById('auth-login-box').classList.toggle('hidden', m === 'signup');
+      document.getElementById('auth-signup-box').classList.toggle('hidden', m === 'login');
+    }
+
+    function renderAuthView() {
+      document.getElementById('nav-user-label').textContent = currentUser ? currentUser.name.split(' ')[0] : '';
+      document.getElementById('account-logged-in').classList.toggle('hidden', !currentUser);
+      document.getElementById('auth-login-box').classList.toggle('hidden', !!currentUser);
+      document.getElementById('auth-signup-box').classList.add('hidden');
+      if (currentUser) {
+        document.getElementById('logged-in-name').textContent = currentUser.name;
+        document.getElementById('logged-in-email').textContent = currentUser.email;
+        document.getElementById('user-avatar-initial').textContent = currentUser.name.charAt(0);
+      }
+    }
+
+    function handleLogin(e) {
+      e.preventDefault();
+      const email = document.getElementById('login-email').value.trim().toLowerCase();
+      const pw = document.getElementById('login-password').value;
+      const u = users.find(x => x.email === email && x.password === pw);
+      const err = document.getElementById('login-error');
+      if (!u) { err.textContent = 'ইমেইল বা পাসওয়ার্ড সঠিক নয়!'; err.classList.remove('hidden'); return; }
+      err.classList.add('hidden');
+      currentUser = { name: u.name, email: u.email }; saveState(); renderAuthView(); showToast('লগইন সফল হয়েছে!');
+    }
+
+    function handleSignup(e) {
+      e.preventDefault();
+      const name = document.getElementById('signup-name').value.trim();
+      const email = document.getElementById('signup-email').value.trim().toLowerCase();
+      const password = document.getElementById('signup-password').value;
+      const err = document.getElementById('signup-error');
+      if (users.some(x => x.email === email)) { err.textContent = 'এই ইমেইলে আগেই অ্যাকাউন্ট আছে!'; err.classList.remove('hidden'); return; }
+      err.classList.add('hidden');
+      users.push({ name, email, password });
+      currentUser = { name, email }; saveState(); renderAuthView(); showToast('অ্যাকাউন্ট তৈরি হয়েছে!');
+    }
+
+    function logoutUser() { currentUser = null; saveState(); renderAuthView(); showToast('লগআউট সম্পন্ন'); }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const pw = document.getElementById('admin-password-input').value.trim().toLowerCase();
+      const err = document.getElementById('admin-login-error');
+      if (pw === 'zia2026') {
+        err.classList.add('hidden');
+        isAdminAuth = true; sessionStorage.setItem('zia_admin_auth', 'true');
+        document.getElementById('admin-password-input').value = '';
+        renderAdminView(); showToast('অ্যাডমিন প্যানেলে স্বাগতম');
+      } else {
+        err.textContent = 'ভুল পাসওয়ার্ড! ছোট হাতের অক্ষরে zia2026 লিখুন।';
+        err.classList.remove('hidden');
+      }
+    }
+
+    function adminLogout() { isAdminAuth = false; sessionStorage.removeItem('zia_admin_auth'); renderAdminView(); }
+
+    function renderAdminView() {
+      document.getElementById('admin-gate').classList.toggle('hidden', isAdminAuth);
+      document.getElementById('admin-dashboard').classList.toggle('hidden', !isAdminAuth);
+      if (isAdminAuth) { renderAdminProducts(); renderAdminOrders(); }
+    }
+
+    function switchAdminTab(tab) {
+      document.getElementById('admin-tab-products').classList.toggle('hidden', tab !== 'products');
+      document.getElementById('admin-tab-orders').classList.toggle('hidden', tab !== 'orders');
+      document.getElementById('tab-btn-products').className = tab === 'products' ? 'px-4 py-2 font-semibold text-sm border-b-2 border-[#1E3A8A] text-[#1E3A8A]' : 'px-4 py-2 font-semibold text-sm border-b-2 border-transparent text-gray-500';
+      document.getElementById('tab-btn-orders').className = tab === 'orders' ? 'px-4 py-2 font-semibold text-sm border-b-2 border-[#1E3A8A] text-[#1E3A8A]' : 'px-4 py-2 font-semibold text-sm border-b-2 border-transparent text-gray-500';
+    }
+
+    function renderAdminProducts() {
+      document.getElementById('admin-product-count').textContent = products.length;
+      document.getElementById('admin-products-tbody').innerHTML = products.map(p => `
+        <tr>
+          <td class="py-2.5 px-3"><img src="${esc(p.image)}" class="w-11 h-11 rounded-lg object-cover border" /></td>
+          <td class="py-2.5 px-3 font-semibold">${esc(p.title)}</td>
+          <td class="py-2.5 px-3 text-gray-600 text-xs">${ageLabel(p.ageGroup)}</td>
+          <td class="py-2.5 px-3 font-semibold text-[#1E3A8A]">৳ ${p.price}</td>
+          <td class="py-2.5 px-3 text-right space-x-2 text-xs">
+            <button onclick="openProductModal('${esc(p.id)}')" class="text-[#2563EB] font-semibold">এডিট</button>
+            <button onclick="deleteProduct('${esc(p.id)}')" class="text-red-600 font-semibold">ডিলিট</button>
+          </td>
+        </tr>`).join('');
+    }
+
+    function renderAdminOrders() {
+      document.getElementById('admin-order-count').textContent = orders.length;
+      const c = document.getElementById('admin-orders-list');
+      if (!orders.length) { c.innerHTML = `<div class="bg-white p-6 rounded-xl border text-center text-gray-500 text-sm">এখনো কোনো অর্ডার আসেনি।</div>`; return; }
+      c.innerHTML = orders.map((o, idx) => `
+        <div class="bg-white p-4 rounded-xl border space-y-1.5">
+          <div class="flex justify-between items-center">
+            <span class="font-bold text-[#1E3A8A]">${esc(o.id)}</span>
+            <select onchange="updateOrderStatus(${idx}, this.value)" class="text-xs border rounded px-2 py-1">
+              <option ${o.status==='নতুন অর্ডার'?'selected':''}>নতুন অর্ডার</option>
+              <option ${o.status==='কনফার্মড'?'selected':''}>কনফার্মড</option>
+              <option ${o.status==='ডেলিভারড'?'selected':''}>ডেলিভারড</option>
+            </select>
+          </div>
+          <p class="text-sm font-semibold">${esc(o.customerName)} • ${esc(o.phone)}</p>
+          <p class="text-xs text-gray-600">${esc(o.address)}</p>
+          <p class="text-xs text-gray-700">${o.items.map(i => `${esc(i.title)} (${esc(i.size)}) x${i.qty}`).join(', ')} — <b>৳ ${o.total}</b></p>
+        </div>`).join('');
+    }
+
+    function updateOrderStatus(idx, s) { orders[idx].status = s; saveState(); showToast('স্ট্যাটাস আপডেট হয়েছে'); }
+
+    function openProductModal(id = null) {
+      const m = document.getElementById('product-modal');
+      const prev = document.getElementById('prod-image-preview');
+      document.getElementById('edit-product-id').value = id || '';
+      document.getElementById('prod-image-file').value = '';
+      if (id) {
+        const p = products.find(x => x.id === id);
+        document.getElementById('product-modal-title').textContent = 'পণ্য এডিট করুন';
+        document.getElementById('prod-title').value = p.title;
+        document.getElementById('prod-age').value = p.ageGroup;
+        document.getElementById('prod-price').value = p.price;
+        document.getElementById('prod-sizes').value = (p.sizes || []).join(', ');
+        document.getElementById('prod-desc').value = p.desc || '';
+        document.getElementById('prod-image-data').value = p.image;
+        prev.querySelector('img').src = p.image; prev.classList.remove('hidden');
+      } else {
+        document.getElementById('product-modal-title').textContent = 'নতুন পণ্য যোগ করুন';
+        document.getElementById('prod-title').value = '';
+        document.getElementById('prod-age').value = '0-2';
+        document.getElementById('prod-price').value = '';
+        document.getElementById('prod-sizes').value = '6-12M, 1-2Y, 2-3Y';
+        document.getElementById('prod-desc').value = '';
+        document.getElementById('prod-image-data').value = '';
+        prev.classList.add('hidden');
+      }
+      m.classList.remove('hidden'); m.classList.add('flex');
+    }
+
+    function closeProductModal() { const m = document.getElementById('product-modal'); m.classList.add('hidden'); m.classList.remove('flex'); }
+
+    function handleImageUpload(e) {
+      const f = e.target.files[0]; if (!f) return;
+      const r = new FileReader();
+      r.onload = ev => {
+        document.getElementById('prod-image-data').value = ev.target.result;
+        const prev = document.getElementById('prod-image-preview');
+        prev.querySelector('img').src = ev.target.result; prev.classList.remove('hidden');
+      };
+      r.readAsDataURL(f);
+    }
+
+    function saveProductFromAdmin(e) {
+      e.preventDefault();
+      const id = document.getElementById('edit-product-id').value;
+      const title = document.getElementById('prod-title').value.trim();
+      const ageGroup = document.getElementById('prod-age').value;
+      const price = Number(document.getElementById('prod-price').value);
+      const sizes = document.getElementById('prod-sizes').value.split(',').map(s => s.trim()).filter(Boolean);
+      const desc = document.getElementById('prod-desc').value.trim();
+      const image = document.getElementById('prod-image-data').value || makeClothingSvg('#EFF6FF', '#2563EB', title.slice(0, 12), 'set');
+      if (id) {
+        const i = products.findIndex(x => x.id === id);
+        if (i !== -1) products[i] = { id, title, ageGroup, price, sizes, desc, image };
+      } else {
+        products.unshift({ id: 'p-' + Date.now(), title, ageGroup, price, sizes, desc, image });
+      }
+      saveState(); closeProductModal(); renderAdminProducts(); renderProducts(); showToast('পণ্য সংরক্ষিত হয়েছে');
+    }
+
+    function deleteProduct(id) {
+      if (!confirm('পণ্যটি মুছে ফেলবেন?')) return;
+      products = products.filter(x => x.id !== id);
+      saveState(); renderAdminProducts(); renderProducts(); showToast('পণ্য ডিলিট হয়েছে');
+    }
+
+    window.addEventListener('hashchange', checkRoute);
+    document.addEventListener('DOMContentLoaded', () => { renderAuthView(); updateCartUI(); checkRoute(); });
+  </script>
+</body>
+</html>
